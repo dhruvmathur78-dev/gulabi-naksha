@@ -78,10 +78,10 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 <body>
 <header><div class="nav">
   <div class="logo"><span class="logo-mark">⌖</span><span>Gulabi Naksha</span></div>
-  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Faydemand Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
+  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
   <button class="btn small light" id="langBtn" onclick="toggleLang()">हिन्दी</button>
 </div></header>
-<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura Faydemand Plot Board</b> below is a beneficial-pocket guide only — <b>ye bikau plot ki list nahi hai</b>.</div>
+<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
 
 <div class="hero"><div class="wrap">
   <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
@@ -177,6 +177,19 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
   <div id="pilotGrid" class="grid grid3"></div>
   <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
   <p class="muted">Sector + plot number allotment/lease papers ya RHB/JDA layout se match · size sq m + sq yd dono clear (gaj confusion khatm) · road width/facing/corner claim sahi · approval/lease/freehold aur transfer charges clear · exact DLC entry e-Panjiyan par + checked date · seller ka rate usi din confirm · project status (approved hai ya sirf proposed) dobara check. Indira Gandhi Nagar Housing Board (RHB) planned colony hai — plot aam taur par <b>sector + plot number</b> se pehchana jata hai, khasra number se nahi.</p></div>
+</div></section>
+
+<section id="pilotTonk" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Tonk Road / Shivdaspura Faydemand Plot Board</h2>
+  <p class="muted">Tonk Road / Shivdaspura side me aane wale time me <b>faydemand ho sakne wale plot pockets</b> — corridor demand, project status aur risk ke hisaab se.</p></div>
+  <div class="pilot-note"><b>⚠️ Ye bikau plot ki list nahi hai — faydemand area/pocket guide hai.</b> Yahan koi specific plot bikau ya available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to khasra, conversion, approval aur rate papers/seller se verify karo.
+  <br><b>Important status correction:</b> Shivdaspura/Barkheda/Chandlai JDA land pooling par <b>April 2026 me Rajasthan High Court stay</b> reported hai; outcome confirm karo. Isliye land pooling ko confirmed fayda mat samjho — ye abhi <b>risk/watchlist</b> hai.
+  <br><b>Metro sach:</b> Metro Phase-2 approved hai (Prahladpura to Todi Mod, target Sep 2031), lekin Shivdaspura Prahladpura end se aage hai — fayda corridor/distance ka hai, station-next-door ka nahi.
+  <br><b>Rate kab dikhega?</b> Pehle sirf fayda aur risk dekho. Kisi pocket par <b>“Rate dekho”</b> click karoge tab <b>DLC reference + market estimate</b> khulega.
+  <br><b>Map note:</b> Site Map par sirf ek <b>approximate beneficial zone</b> circle hai. Kisi plot ka exact point nahi hai.</div>
+  <div id="tonkGrid" class="grid grid3"></div>
+  <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
+  <p class="muted">Khasra number jamabandi + Bhu Naksha se match · plot stayed land-pooling scheme ke andar hai ya nahi — <b>JDA se likhit me confirm</b> · 90-A / conversion status · JDA approved layout hai ya farm land · RERA registration (agar project hai) · patta/registry chain · ring-road/control-line alignment · exact colony/village DLC e-Panjiyan par + checked date · Jaipur Junction se lagbhag 30 km distance apne daily travel se match karo.</p></div>
 </div></section>
 
 <section id="compareSection" style="background:#fff"><div class="wrap">
@@ -305,11 +318,11 @@ const projects=[
 {id:'jhalana-elevated',name:'Jhalana Bypass Elevated Road',type:'road',status:'Approved — start not confirmed',color:'#175cd3',coords:[[26.86,75.83],[26.845,75.86],[26.825,75.885]],summary:'Aranya Bhavan to Jagatpura ROB, 4.4 km elevated road approved by JDA; start not confirmed in reports.',benefit:'Jagatpura / Jhalana side connectivity for homes and rental flats.',risk:'Approved does not mean built. Check tender/work order before paying premium.',source:'Jaipur flyover status reports, Dec 2026',sourceUrl:'https://housdy.com/blog/jaipur-flyovers-elevated-roads-2026',date:'Checked 25 Dec 2026'},
 {id:'hitech',name:'Hi-Tech City, Padasoli (Bassi)',type:'township',status:'Only reported / proposed',color:'#b42318',coords:[[26.83,76.02]],summary:'Reported 1,698 hectare Hi-Tech City near Padasoli, Bassi. Official notification/site allotment not found in research.',benefit:'If notified and built, east Jaipur/Bassi land demand can change.',risk:'High rumour risk today. Treat as watchlist, not confirmed project.',source:'Newspaper plan report, 19 Dec 2026; no notification found',sourceUrl:'https://agrizameen.com/blogs/future-jaipur-plan-7000-sq-km-hi-tech-city-medicity-land-pooling.html',date:'Checked 25 Dec 2026'},
 {id:'medicity',name:'Medicity, Ajmer Highway side',type:'township',status:'Only reported / proposed',color:'#b42318',coords:[[26.90,75.62]],summary:'Reported Medicity sites on Jaipur–Ajmer highway side (Gedha, Dahmi Kalan, Chhitroli). No JDA allotment order found in research.',benefit:'Hospital/medical hub can support rental flats and Airbnb for patients/families if confirmed.',risk:'Site not confirmed. Do not buy only on Medicity name.',source:'Newspaper plan report, 19 Dec 2026; no allotment order found',sourceUrl:'https://agrizameen.com/blogs/future-jaipur-plan-7000-sq-km-hi-tech-city-medicity-land-pooling.html',date:'Checked 25 Dec 2026'},
-{id:'land-pooling',name:'JDA Land Pooling — Shivdaspura / Tonk Road side',type:'township',status:'Work reported under way',color:'#146c43',coords:[[26.735,75.82]],summary:'Land pooling schemes reported on Tonk Road at Shivdaspura and Diggi–Malpura road side, about 330 hectares combined in report.',benefit:'South Jaipur growth corridor for plotted development and future homes.',risk:'Check scheme approval, land use, conversion and exact khasra before buying.',source:'Future Jaipur plan report, Dec 2026',sourceUrl:'https://agrizameen.com/blogs/future-jaipur-plan-7000-sq-km-hi-tech-city-medicity-land-pooling.html',date:'Checked 25 Dec 2026'},
+{id:'land-pooling',name:'JDA Land Pooling — Shivdaspura / Tonk Road side',type:'township',status:'Proposed — High Court stay reported Apr 2026',color:'#b42318',coords:[[26.735,75.82]],summary:'JDA land pooling Shivdaspura/Barkheda/Chandlai (about 166 hectares) was stayed by Rajasthan High Court in April 2026; outcome not found in research checked 25 Dec 2026.',benefit:'Only a watchlist benefit if the stay is lifted and scheme is finally approved — do not treat as confirmed benefit today.',risk:'High risk: khasra may fall inside stayed scheme. Confirm outcome and khasra status with JDA in writing before any advance. Check 90-A/conversion and layout approval.',source:'Rajasthan Patrika 28 Apr 2026 (stay report); outcome not found',sourceUrl:'https://agrizameen.com/blogs/future-jaipur-plan-7000-sq-km-hi-tech-city-medicity-land-pooling.html',date:'Checked 25 Dec 2026'},
 {id:'demo-60ft',name:'Example: 60 ft Sector Road (demo layer)',type:'road',status:'Demo example only',color:'#6941c6',coords:[[26.75,75.80],[26.74,75.84],[26.725,75.875]],summary:'This dashed line only shows how a future 60 ft road will appear. It is not a real road claim.',benefit:'Plots near a real approved 60 ft road usually get better access and demand.',risk:'In real data, road width, alignment and approval must come from JDA master/zonal/sector plan.',source:'Demo layer by Gulabi Naksha',sourceUrl:'#sources',date:'Demo'}
 ];
 const plots=[
-{id:'p1',name:'Demo Plot A — Shivdaspura, Tonk Road side',side:'south',lat:26.738,lng:75.825,size:200,dlc:14000,market:24000,project:'Land pooling + Metro Phase-2 corridor',distance:2.2,statusScore:16,road:'Near main corridor (demo)',best:['home','investment','flats'],why:'South growth side, future township demand, price premium is moderate in demo data.',risk:'Verify JDA scheme, conversion, khasra and exact road before real purchase.'},
+{id:'p1',name:'Demo Plot A — Shivdaspura, Tonk Road side',side:'south',lat:26.738,lng:75.825,size:200,dlc:6000,market:27000,project:'Tonk Road corridor; land pooling stayed (watchlist)',distance:2.2,statusScore:6,road:'Near main corridor (demo)',best:['home','investment','flats'],why:'South corridor demand hai, lekin demo DLC sirf nearby-reference type hai aur market premium bahut high hai.',risk:'Land pooling par High Court stay reported Apr 2026 — outcome JDA se likhit me confirm karo. Khasra, 90-A/conversion aur layout approval bina advance mat do.'},
 {id:'p2',name:'Demo Plot B — Jagatpura side',side:'south',lat:26.822,lng:75.875,size:180,dlc:22000,market:38000,project:'Jhalana elevated road (approved)',distance:1.4,statusScore:18,road:'Good city access (demo)',best:['home','airbnb','flats'],why:'Near education/hospital/city demand; suitable for rental flats and Airbnb in demo logic.',risk:'Market premium is high; negotiate and check approved colony/RERA.'},
 {id:'p3',name:'Demo Plot C — Ajmer Road / Bagru side',side:'west',lat:26.885,lng:75.60,size:250,dlc:11000,market:19000,project:'Medicity reported + Ajmer Road growth',distance:3.5,statusScore:7,road:'Highway side (demo)',best:['investment','flats'],why:'Lower entry price in demo data; benefit depends on confirmed projects.',risk:'Medicity is only reported. Do not pay confirmed-project price.'},
 {id:'p4',name:'Demo Plot D — Kalwar Road side',side:'west',lat:26.955,lng:75.68,size:220,dlc:12000,market:21000,project:'North Ring Road proposed side',distance:2.8,statusScore:10,road:'Developing road side (demo)',best:['home','investment'],why:'Outer urban home/investment option if ring road approval comes.',risk:'Ring road approval pending; check alignment/acquisition.'},
@@ -365,6 +378,10 @@ function drawLayers(filter){
     zone.bindPopup('<b>Jagatpura Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Ye kisi ek plot ka exact point nahi hai.');
     zone.on('click',()=>document.getElementById('pilotJagatpura').scrollIntoView({behavior:'smooth'}));
     zone.addTo(map);layers.push(zone);
+    const zone2=L.circle([26.735,75.82],{color:'#7a1f2b',weight:3,dashArray:'8 8',fillColor:'#7a1f2b',fillOpacity:.12,radius:1800});
+    zone2.bindPopup('<b>Tonk Road / Shivdaspura Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Land pooling: High Court stay reported Apr 2026, outcome confirm karo.<br>Ye kisi ek plot ka exact point nahi hai.');
+    zone2.on('click',()=>document.getElementById('pilotTonk').scrollIntoView({behavior:'smooth'}));
+    zone2.addTo(map);layers.push(zone2);
   }
   adminItems.forEach(a=>{
     if(filter!=='all'&&a.type!==filter)return;
@@ -444,11 +461,73 @@ function togglePocketRate(id,btn){
   const el=document.getElementById('pocket-rate-'+id);if(!el)return;
   const open=el.classList.toggle('open');
   if(btn)btn.textContent=open?'Rate band karo':'Rate dekho — DLC + estimate';
-  if(open&&!el.dataset.done){const x=pilotPockets.find(p=>p.id===id);if(x){el.innerHTML=pilotRateHtml(x);el.dataset.done='1';}}
+  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
 }
 function renderPilot(){
   const el=document.getElementById('pilotGrid');if(!el)return;
   el.innerHTML=pilotPockets.map(x=>`<article class="card pilot-card">
+    <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
+    <h3 style="margin-top:10px">${esc(x.title)}</h3>
+    <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
+    <p><b>Aane wale time me kyun faydemand:</b> ${esc(x.why)}</p>
+    <div class="kv">
+      <div><span>Nearby project / demand</span><b>${esc(x.project)}</b></div>
+      <div><span>Project status</span><b>${esc(x.status)}</b></div>
+    </div>
+    <div class="pilot-check"><b>⚠️ Risk / dhyaan do:</b> ${esc(x.risk)}</div>
+    <p style="margin-top:12px"><button class="btn small" type="button" onclick="togglePocketRate('${x.id}',this)">Rate dekho — DLC + estimate</button></p>
+    <div class="pocket-rate" id="pocket-rate-${x.id}" aria-live="polite"></div>
+    </article>`).join('');
+}
+
+const tonkPockets=[
+ {id:'tonk-main',title:'Shivdaspura Toll / Main Road Side Pocket',score:82,best:'Investment · Home · Independent flats',
+  why:'Tonk Road main corridor par access aur Sitapura/airport side ki demand ka fayda mil sakta hai. Chaudi road ke paas wale pockets me home/flats dono ka use asaan hota hai.',
+  project:'Tonk Road corridor + Metro Phase-2 (Prahladpura end side)',status:'Metro Approved, target Sep 2031 — Shivdaspura station ke paas nahi, corridor fayda hai',
+  risk:'Jaipur Junction se lagbhag 30 km hai. Highway access/service road, khasra stayed pooling scheme me hai ya nahi, aur 90-A/conversion pehle confirm karo.',
+  dlcText:'Nearby Chaksu reference: main road up to approx ₹7,000/sq yd',dlcLow:5400,dlcHigh:7000,estLow:28000,estHigh:34000},
+ {id:'tonk-gated',title:'Bada Padampura Gated Township Side Pocket',score:80,best:'Dream house · Investment',
+  why:'Planned gated township side me layout, road aur amenities comparatively clear ho sakte hain, isliye family home ke liye ye pocket faydemand ho sakta hai — agar approval sahi ho.',
+  project:'Private gated township demand (benchmark only)',status:'Township/RERA/JDA approval har project ka alag verify karo',
+  risk:'Premium gated benchmark sold-out type ho sakta hai — isse kisi plot ki availability confirm nahi hoti. Maintenance, approval aur patta chain check karo.',
+  dlcText:'Nearby Chaksu reference: approx ₹3,800–7,000/sq yd',dlcLow:3800,dlcHigh:7000,estLow:35000,estHigh:45000},
+ {id:'tonk-watch',title:'Chandlai / Barkheda Watchlist Pocket',score:58,best:'Long-term watchlist only',
+  why:'Agar land-pooling stay hat-ta hai aur scheme final approve hoti hai to is side ko fayda ho sakta hai. Aaj ke din ye sirf watchlist hai, confirmed fayda nahi.',
+  project:'JDA Land Pooling — Shivdaspura/Barkheda/Chandlai',status:'Proposed — High Court stay reported Apr 2026, outcome confirm karo',
+  risk:'Sabse zyada risk yahi hai: khasra stayed scheme ke andar ho sakta hai. JDA se likhit confirmation bina advance bilkul mat do, aur confirmed-project wala premium mat do.',
+  dlcText:'Nearby Chaksu reference: approx ₹3,800–7,000/sq yd',dlcLow:3800,dlcHigh:7000,estLow:20000,estHigh:26000},
+ {id:'tonk-corridor',title:'Sitapura / Prahladpura Corridor Side Pocket',score:86,best:'Independent flats · Airbnb/rental · Home',
+  why:'Sitapura jobs, airport side aur Metro Phase-2 ke Prahladpura end ke comparatively paas hone se rental/flats demand ka fayda sabse zyada yahi mil sakta hai.',
+  project:'Metro Phase-2 + Sitapura industrial/airport demand',status:'Metro Approved Apr 2026, target Sep 2031',
+  risk:'Entry price Shivdaspura interior se high ho sakta hai. Industrial/residential land use, noise aur exact station distance confirm karo.',
+  dlcText:'Nearby Chaksu reference sirf Shivdaspura side ke liye hai; Sitapura side ka exact DLC e-Panjiyan par confirm karo',dlcLow:3800,dlcHigh:7000,estLow:28000,estHigh:35000},
+ {id:'tonk-interior',title:'Interior Budget Pocket',score:68,best:'Dream house · Long-term investment',
+  why:'Main road se andar ordinary colony pockets me entry comparatively kam ho sakti hai. Ghar banakar rehne walon aur lambe time walon ke liye faydemand ho sakta hai.',
+  project:'Tonk Road south growth (gradual)',status:'Koi turant confirmed project fayda pakka nahi; land pooling stayed/watchlist',
+  risk:'90-A/conversion, JDA layout vs farm land, road/paani/sewer aur patta chain khud verify karo. Sirf sasta dekh kar mat lo.',
+  dlcText:'Nearby Chaksu reference: interior approx ₹3,800/sq yd',dlcLow:3800,dlcHigh:5400,estLow:18000,estHigh:24000}
+];
+function tonkRateHtml(x){
+  const premLow=Math.round((x.estLow/x.dlcHigh-1)*100),premHigh=Math.round((x.estHigh/x.dlcLow-1)*100);
+  const rows=[100,111,200].map(size=>{
+    const low=size*x.estLow,high=size*x.estHigh;
+    const totalLow=low+stampEstimate(low,'man'),totalHigh=high+stampEstimate(high,'man');
+    return `<div><span>${size} sq yd example total*</span><b>${lakh(totalLow)} – ${lakh(totalHigh)}</b></div>`;
+  }).join('');
+  return `<b>DLC reference:</b> ${x.dlcText}<br>
+  <span class="small muted">Exact Shivdaspura DLC verified nahi hai. Upar wala nearby <b>Chaksu urban residential DLC reference</b> hai (interior ₹4,500/sq m, main road up to ₹8,400/sq m ≈ ₹3,800–7,000/sq yd; Finobazaar summary, in force 5 Nov 2026). Exact colony/village DLC registry se pehle e-Panjiyan par confirm karo.</span>
+  <div class="kv" style="margin-top:10px">
+    <div><span>Market estimate range</span><b>${inr(x.estLow)}–${inr(x.estHigh)}/sq yd</b></div>
+    <div><span>Premium over DLC reference (approx)</span><b>${premLow}%–${premHigh}%</b></div>
+    ${rows}
+  </div>
+  <p class="small"><b>Estimate samjho:</b> ordinary colony fair starting point lagbhag ₹24,000–30,000/sq yd aur Shivdaspura/Chandlai middle ask lagbhag ₹28,964/sq yd (PropertyNivesh adverts read 23–24 Dec 2026; Housing avg lagbhag ₹27,900/sq yd). Premium gated township last quote ₹45,000/sq yd sold-out benchmark only hai (5 Dec 2026). Ye asking signals hain, sale price nahi, aur koi plot bikau bataya nahi gaya hai.</p>
+  <p class="small"><b>Asli plot mile to verify karo:</b> khasra jamabandi/Bhu Naksha match · stayed pooling scheme me hai ya nahi, JDA se likhit me · 90-A/conversion · JDA layout vs farm land · RERA · patta chain · exact DLC e-Panjiyan par.</p>
+  <p class="small muted">*Example total me stamp/registry estimate (man/joint buyer approx) shamil hai. Exact charges e-Panjiyan par confirm karo.</p>`;
+}
+function renderTonk(){
+  const el=document.getElementById('tonkGrid');if(!el)return;
+  el.innerHTML=tonkPockets.map(x=>`<article class="card pilot-card">
     <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
     <h3 style="margin-top:10px">${esc(x.title)}</h3>
     <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
@@ -600,7 +679,7 @@ document.getElementById('detailModal').addEventListener('click',e=>{if(e.target.
 /* CHATBOT LOGIC START */
 const CHAT_PURPOSE_LABEL={home:'Dream house',airbnb:'Airbnb / rental',flats:'Independent flats',investment:'Investment'};
 const CHAT_SIDE_LABEL={all:'Any side',south:'South — Tonk Road / Jagatpura / Sitapura',west:'West — Ajmer Road / Kalwar Road',east:'East — Agra Road / Bassi',north:'North — Vidhyadhar Nagar / Delhi Road'};
-const CHAT_PLOT_STATUS={p1:'Land pooling work reported under way; Metro Phase-2 approved',p2:'Jhalana elevated road approved, start not confirmed',p3:'Medicity only reported — not confirmed',p4:'North Ring Road proposed — approval sought',p5:'Hi-Tech City only reported — not confirmed',p6:'Metro Phase-2 approved',p7:'Metro Phase-2 approved',p8:'Existing city demand; no single confirmed project premium'};
+const CHAT_PLOT_STATUS={p1:'Land pooling High Court stay reported Apr 2026 — watchlist; Metro Phase-2 approved (corridor)',p2:'Jhalana elevated road approved, start not confirmed',p3:'Medicity only reported — not confirmed',p4:'North Ring Road proposed — approval sought',p5:'Hi-Tech City only reported — not confirmed',p6:'Metro Phase-2 approved',p7:'Metro Phase-2 approved',p8:'Existing city demand; no single confirmed project premium'};
 function chatNorm(t){return String(t||'').toLowerCase().trim();}
 function chatParseBudget(text){
   const t=chatNorm(text).replace(/,/g,'');
@@ -667,9 +746,9 @@ function chatAreaGuide(purpose){
   if(purpose==='flats')return `<b>Independent flats ke liye beneficial area type:</b><br>
   1. <b>Jagatpura / Sitapura</b> — rental demand aur city access.<br>
   2. <b>Vidhyadhar Nagar</b> — developed demand + approved Metro, lekin entry price high.<br>
-  3. <b>Tonk Road / Shivdaspura</b> — south growth aur land-pooling work reported; scheme approval aur conversion check karo.<br>
+  3. <b>Tonk Road / Shivdaspura</b> — south corridor growth, lekin land pooling par High Court stay reported Apr 2026 hai; use confirmed fayda mat samjho, conversion aur khasra check karo.<br>
   Flats se pehle land use, road width, JDA approval aur paani/sewer zaroor check karo.`;
-  if(purpose==='investment')return `<b>Investment me status sabse important hai:</b> approved/under-construction project par premium samajh aata hai; sirf proposed/reported project (North Ring Road, Hi-Tech City, Medicity) par confirmed-project wala price mat do. Ajmer Road aur Bassi side entry price kam ho sakta hai, lekin risk zyada hai. Profit ki koi guarantee nahi hai.`;
+  if(purpose==='investment')return `<b>Investment me status sabse important hai:</b> approved/under-construction project par premium samajh aata hai; sirf proposed/reported/stayed project (North Ring Road, Hi-Tech City, Medicity, Shivdaspura land pooling) par confirmed-project wala price mat do. Ajmer Road aur Bassi side entry price kam ho sakta hai, lekin risk zyada hai. Profit ki koi guarantee nahi hai.`;
   return `<b>Dream house ke liye:</b> family use me developed area, road, paani, school aur daily travel pehle dekho — sirf aane wale project ke naam par door plot mat lo. Vidhyadhar Nagar/Jagatpura developed demand wale hain; Tonk Road/Shivdaspura growth side hai; Ajmer Road side budget me bada plot mil sakta hai, lekin project status check karo.`;
 }
 function chatCompute(raw,state){
@@ -714,12 +793,22 @@ function chatCompute(raw,state){
   if(/dlc|डीएलसी|stamp duty|registry charge/.test(t)){
     return reply('<b>DLC rate</b> sarkar ka minimum rate hai, jis par stamp duty lagti hai. Ye seller ki market price nahi hai — market price aam taur par zyada hoti hai. Isliye hum suggestion me <b>market asking price + DLC premium + stamp estimate</b> teeno dekhte hain, sirf DLC nahi. Exact colony ka DLC e-Panjiyan par confirm karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'calculator\')">Rate Board / calculator</button><button type="button" onclick="chatGo(\'khasra\')">DLC reference table</button></div>');
   }
+  if(/tonk road|shivdaspura|chandlai|barkheda|टोंक|शिवदासपुरा/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|कितने|रेट/.test(t)&&!chatParseBudget(text)){
+    const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
+    const pockets=tonkPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
+      <b>Best for:</b> ${esc(x.best)}<br><b>Kyun faydemand:</b> ${esc(x.why)}<br>
+      <b>Nearby:</b> ${esc(x.project)} · <b>Status:</b> ${esc(x.status)}<br><b>Risk:</b> ${esc(x.risk)}
+      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}','pilotTonk')">Rate dekho — DLC + estimate</button></div></div>`).join('');
+    return reply(`<b>Tonk Road / Shivdaspura me plot chahiye</b> to pehle ye <b>faydemand pockets</b> dekho. <b>Ye bikau plot ki list nahi hai</b> — koi specific plot available nahi bataya gaya hai, kyunki humein khud confirm nahi hai.<br>
+    <b>Dhyaan do:</b> Shivdaspura land pooling par <b>High Court stay reported Apr 2026</b> hai, outcome confirm karo — use confirmed fayda mat samjho. Metro approved hai lekin Shivdaspura station ke paas nahi hai.${wantsRate?'<br>Rate har pocket ke <b>“Rate dekho”</b> button par milega — DLC reference + market estimate ke saath.':''}${pockets}
+    <div class="chat-actions"><button type="button" onclick="chatGo('pilotTonk')">Tonk Faydemand Board kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
+  }
   if(/jagatpura|indira gandhi|इंदिरा गांधी|जगतपुरा/.test(t)&&!/khasra|खसरा/.test(t)){
     const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
     const pockets=pilotPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
       <b>Best for:</b> ${esc(x.best)}<br><b>Kyun faydemand:</b> ${esc(x.why)}<br>
       <b>Nearby:</b> ${esc(x.project)} · <b>Status:</b> ${esc(x.status)}<br><b>Risk:</b> ${esc(x.risk)}
-      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}')">Rate dekho — DLC + estimate</button></div></div>`).join('');
+      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}','pilotJagatpura')">Rate dekho — DLC + estimate</button></div></div>`).join('');
     return reply(`<b>Jagatpura me plot chahiye</b> to pehle ye <b>faydemand pockets</b> dekho. <b>Ye bikau plot ki list nahi hai</b> — koi specific plot available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to papers se verify karna hoga.${wantsRate?'<br>Rate har pocket ke <b>“Rate dekho”</b> button par milega — DLC rate + market estimate ke saath.':''}${pockets}
     <div class="chat-actions"><button type="button" onclick="chatGo('pilotJagatpura')">Faydemand Board kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
   }
@@ -788,7 +877,7 @@ function toggleChat(open){
   if(show)setTimeout(()=>document.getElementById('chatInput').focus(),60);
 }
 function chatGo(id){toggleChat(false);const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});}
-function chatPocketRate(id){toggleChat(false);const sec=document.getElementById('pilotJagatpura');if(sec)sec.scrollIntoView({behavior:'smooth'});setTimeout(()=>{const el=document.getElementById('pocket-rate-'+id);if(el&&!el.classList.contains('open'))togglePocketRate(id,el.parentElement.querySelector('button'));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});},450);}
+function chatPocketRate(id,sectionId){toggleChat(false);const sec=document.getElementById(sectionId||'pilotJagatpura');if(sec)sec.scrollIntoView({behavior:'smooth'});setTimeout(()=>{const el=document.getElementById('pocket-rate-'+id);if(el&&!el.classList.contains('open'))togglePocketRate(id,el.parentElement.querySelector('button'));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});},450);}
 function chatFocusPlot(id){
   const p=plots.find(x=>x.id===id);if(!p)return;
   toggleChat(false);document.getElementById('mapSection').scrollIntoView({behavior:'smooth'});
@@ -803,7 +892,7 @@ function chatCalcPlot(id){
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleChat(false);});
 
-initMap();renderProjects();renderPlots();renderPilot();renderAdmin();runCalculator();
+initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAdmin();runCalculator();
 </script>
 </body>
 </html>
