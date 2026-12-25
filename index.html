@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gulabi Naksha — Jaipur Plots, DLC Rate & Upcoming Projects</title>
+<meta name="description" content="Understand Jaipur and outer urban Jaipur plots with khasra guidance, DLC rate vs market price, and upcoming projects like metro, ring road and 60 ft roads.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root{--green:#7a1f2b;--green2:#9b2c3d;--mint:#fbe9e7;--amber:#c9962e;--ink:#2b1a1a;--muted:#735a5a;--line:#ecd8d3;--red:#b42318;--blue:#175cd3;--purple:#8a3324;--bg:#fff8f3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--green2);font-weight:650;text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{max-width:1180px;margin:auto;padding:12px 18px;display:flex;align-items:center;gap:18px;justify-content:space-between}
+.logo{display:flex;gap:10px;align-items:center;font-weight:850;font-size:19px;color:var(--green)}.logo-mark{width:38px;height:42px;border-radius:19px 19px 7px 7px;border:2px solid var(--amber);background:var(--green);color:#fff;display:grid;place-items:center;font-size:20px}
+.navlinks{display:flex;gap:16px;flex-wrap:wrap;font-size:14px}.navlinks a{color:var(--ink);font-weight:600}
+.btn{border:0;border-radius:999px;padding:11px 18px;background:var(--green);color:#fff;font-weight:750;cursor:pointer;display:inline-block}.btn:hover{background:var(--green2);text-decoration:none}.btn.light{background:#fff;color:var(--green);border:1px solid var(--green)}.btn.amber{background:var(--amber);color:#231a00}.btn.small{padding:8px 13px;font-size:14px}
+.wrap{max-width:1180px;margin:auto;padding:0 18px}
+.hero{background:linear-gradient(135deg,#4a121d,#7a1f2b 52%,#b3543f);color:#fff;padding:54px 0 42px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:34px 34px;pointer-events:none}.hero .wrap{position:relative}
+.hero h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,5vw,54px);line-height:1.08;margin:8px 0 14px;max-width:820px}.hero p{font-size:18px;max-width:820px;color:#e6f3ea}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:999px;font-size:13px;font-weight:750}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}.trust div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:14px}.trust b{display:block;font-size:17px}.trust span{font-size:13px;color:#dcefe2}
+.demo-banner{background:#fff4cc;border-bottom:1px solid #f0d36a;color:#5c4700;padding:11px 18px;text-align:center;font-size:14px}
+section{padding:42px 0}.section-head{max-width:800px;margin-bottom:20px}h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(26px,3.5vw,38px);line-height:1.15;margin:0 0 10px;color:#4a121d}h3{margin:0 0 8px}.muted{color:var(--muted)}
+.grid{display:grid;gap:16px}.grid3{grid-template-columns:repeat(3,1fr)}.grid2{grid-template-columns:repeat(2,1fr)}
+.card{background:linear-gradient(180deg,#fff,#fffaf6);border:1px solid var(--line);border-top:5px solid var(--amber);border-radius:8px 8px 20px 20px;padding:20px;box-shadow:0 10px 26px rgba(74,18,29,.08)}
+.icon{font-size:28px;margin-bottom:8px}.tag{display:inline-block;padding:3px 9px;border:1.5px dashed currentColor;border-radius:4px;text-transform:uppercase;letter-spacing:.04em;background:var(--mint);color:var(--green);font-size:12px;font-weight:800;margin:2px 3px 2px 0}
+.tag.amber{background:#fff2bf;color:#6b5200}.tag.red{background:#fee4e2;color:var(--red)}.tag.blue{background:#e0ebff;color:var(--blue)}.tag.purple{background:#ebe9fe;color:var(--purple)}.tag.grey{background:#eef2f0;color:#475467}
+#map{height:540px;border-radius:22px;border:1px solid var(--line);overflow:hidden;z-index:1;background:#e8efe9}
+.map-tools{display:flex;gap:9px;flex-wrap:wrap;margin:14px 0}.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 13px;cursor:pointer;font-weight:700}.chip.active{background:var(--green);color:#fff;border-color:var(--green)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;margin-top:10px}.dot{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:5px}
+.plot-card{cursor:pointer;transition:.18s;border:2px dashed #c98a7d;border-top:5px solid var(--amber)}.plot-card:hover{transform:translateY(-2px);border-color:#9fc7ae}.price{font-size:22px;font-weight:850;color:var(--green)}.small{font-size:13px}.score{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:var(--green);font-weight:900;font-size:19px;flex:0 0 auto}
+.row{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:13px 0}.kv div{background:#f6f9f7;border-radius:12px;padding:9px}.kv span{display:block;font-size:12px;color:var(--muted)}.kv b{font-size:14px}
+label{font-weight:750;font-size:14px;display:block;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #cbd8cf;border-radius:12px;background:#fff;font:inherit}textarea{min-height:76px}
+.result{background:var(--mint);border:1px solid #b9dcc6;border-radius:16px;padding:16px;margin-top:16px}.warn{background:#fff4cc;border-color:#f0d36a}.danger{background:#fff1f0;border-color:#f3b8b2}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden}th,td{padding:11px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}th{background:var(--mint)}
+.steps{counter-reset:step}.step{display:flex;gap:14px;margin:16px 0}.stepnum{counter-increment:step;width:34px;height:34px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:850;flex:0 0 auto}.stepnum:before{content:counter(step)}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px 18px;margin:10px 0}summary{font-weight:800;cursor:pointer}
+footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:2000;padding:18px;overflow:auto}.modal.open{display:block}.modal-box{background:#fff;max-width:760px;margin:28px auto;border-radius:22px;padding:24px}.close{float:right;border:0;background:#eef2f0;border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer}
+@media(max-width:850px){.grid3,.grid2,.trust{grid-template-columns:1fr}.navlinks{display:none}#map{height:430px}.hero{padding-top:38px}}
+@media print{header,.hero,.demo-banner,.map-tools,#finder,#calculator,#admin,#compareSection,.no-print{display:none!important}body{background:#fff}section{padding:12px 0}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+  <div class="logo"><span class="logo-mark">⌖</span><span>Gulabi Naksha</span></div>
+  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
+  <button class="btn small light" id="langBtn" onclick="toggleLang()">हिन्दी</button>
+</div></header>
+<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data.</div>
+
+<div class="hero"><div class="wrap">
+  <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
+  <h1 data-en="Plot lene se pehle, naksha samjho." data-hi="प्लॉट लेने से पहले, नक्शा समझो।">Plot lene se pehle, naksha samjho.</h1>
+  <p data-en="See plots on a map, understand khasra number, government DLC rate and real market price, and check which upcoming road, metro or project is coming near the plot." data-hi="मैप पर प्लॉट देखें, खसरा नंबर, सरकारी DLC रेट और असली मार्केट कीमत समझें, और जानें कि प्लॉट के पास कौन-सी सड़क, मेट्रो या प्रोजेक्ट आ रहा है।">See plots on a map, understand khasra number, government DLC rate and real market price, and check which upcoming road, metro or project is coming near the plot.</p>
+  <div class="hero-actions"><a class="btn amber" href="#finder">Budget se plot dhundho</a><a class="btn light" href="#mapSection">Site Map dekho</a><a class="btn light" href="#sell">Plot bechna hai</a></div>
+  <div class="trust">
+    <div><b>Map + Khasra</b><span>Where is the plot, really?</span></div>
+    <div><b>DLC vs Market</b><span>Government rate is not selling price</span></div>
+    <div><b>Upcoming Projects</b><span>Road, metro, township, industry</span></div>
+    <div><b>Source + Date</b><span>Proposed is not approved</span></div>
+  </div><svg viewBox="0 0 1180 92" width="100%" height="74" aria-hidden="true" style="display:block;margin-top:26px;opacity:.92"><path fill="rgba(255,235,214,.20)" d="M0 92V58h55V38h28v20h42V28q24-24 48 0v30h55V44h30V24h18v20h30v14h58V34q28-30 56 0v24h62V46h34V26h16v20h34v12h58V30q26-26 52 0v28h60V42h30V22h18v20h30v16h58V34q28-30 56 0v24h62V48h36V28h18v20h36v44z"/><g fill="rgba(74,18,29,.55)"><path d="M82 92V66q10-13 20 0v26zM205 92V62q12-16 24 0v30zM350 92V66q10-13 20 0v26zM520 92V60q13-17 26 0v32zM700 92V66q10-13 20 0v26zM875 92V62q12-16 24 0v30zM1045 92V66q10-13 20 0v26z"/></g></svg>
+</div></div>
+
+<section><div class="wrap">
+  <div class="section-head"><h2>Ye website aapki madad kaise karegi?</h2><p class="muted">Made for a person who knows nothing about property. Simple words, clear reasons, and warnings before money is paid.</p></div>
+  <div class="grid grid3">
+    <div class="card"><div class="icon">🏠</div><h3>Dream house buyer</h3><p>Tell your budget and area. We show plots near coming roads/metro, with total cost including stamp duty estimate — not only plot price.</p></div>
+    <div class="card"><div class="icon">🏨</div><h3>Airbnb / rental income</h3><p>See which areas suit Airbnb or rental flats: near airport, metro, hospitals, universities and tourist/business movement.</p></div>
+    <div class="card"><div class="icon">🏢</div><h3>Independent flats builder</h3><p>Check where flats can sell or rent better because of a coming project, road width, land use and demand nearby.</p></div>
+    <div class="card"><div class="icon">📈</div><h3>Investor</h3><p>Compare DLC rate, seller asking price and project status. A proposed project and an approved project do not have the same value.</p></div>
+    <div class="card"><div class="icon">🤝</div><h3>Plot seller</h3><p>Understand a fair asking range using DLC, nearby market price and upcoming-project benefit — without pricing too low or too high.</p></div>
+    <div class="card"><div class="icon">⚠️</div><h3>Fraud protection</h3><p>Red flags: plot inside a proposed road, no JDA/RERA check, wrong khasra, green-belt land, or a project that is only a rumour.</p></div>
+  </div>
+</div></section>
+
+<section id="mapSection" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Site Map: plots + aane wale projects</h2><p class="muted">Tap a project line/marker or a demo plot. Project routes are approximate in this demo; official alignment must be checked from JDA/NHAI/Metro sources before buying.</p></div>
+  <div class="map-tools" id="filters">
+    <button class="chip active" data-filter="all">All</button>
+    <button class="chip" data-filter="road">Roads</button>
+    <button class="chip" data-filter="metro">Metro</button>
+    <button class="chip" data-filter="township">Township / City</button>
+    <button class="chip" data-filter="industrial">Industrial</button>
+    <button class="chip" data-filter="plot">Demo plots</button>
+  </div>
+  <div id="map" aria-label="Jaipur land and upcoming projects map"></div>
+  <div class="legend">
+    <span><i class="dot" style="background:#146c43"></i>Under construction / work started</span>
+    <span><i class="dot" style="background:#175cd3"></i>Approved</span>
+    <span><i class="dot" style="background:#f2b705"></i>Proposed / approval sought</span>
+    <span><i class="dot" style="background:#b42318"></i>Only reported / not confirmed</span>
+    <span><i class="dot" style="background:#6941c6"></i>Demo plot</span>
+  </div>
+  <div id="projectList" class="grid grid2" style="margin-top:18px"></div>
+</div></section>
+
+
+<section id="khasra"><div class="wrap">
+  <div class="section-head"><h2>Real Khasra Check</h2><p class="muted">Real khasra number comes from the seller’s papers and jamabandi — we will never invent it. Enter the details you have, then verify the same number on the official government map and record.</p></div>
+  <div class="grid grid2">
+    <div class="card">
+      <label>District</label><input id="khDistrict" value="Jaipur">
+      <label>Tehsil (example: Sanganer, Jhotwara, Amer)</label><input id="khTehsil" placeholder="Tehsil name">
+      <label>Village / area name</label><input id="khVillage" placeholder="Village name as in jamabandi">
+      <label>Real khasra number (from papers)</label><input id="khNumber" placeholder="Example: 214/2">
+      <label>Colony name for DLC rate</label><input id="khColony" placeholder="Example: Indira Gandhi Nagar, Jagatpura">
+      <p><button class="btn" onclick="runKhasraCheck()">Make my verification checklist</button></p>
+    </div>
+    <div class="card"><h3>Official check steps</h3>
+      <p><b>1. Bhu Naksha:</b> Viewmap → District → Tehsil → RI → Halka → Village → Sheet → Plot No. (khasra).<br><a target="_blank" href="https://bhunaksha.rajasthan.gov.in/Viewmap/">Open official Bhu Naksha map</a></p>
+      <p><b>2. Apna Khata:</b> Check jamabandi by khata, khasra or owner name. Seller name and khasra must match.<br><a target="_blank" href="https://apnakhata.rajasthan.gov.in/">Open Apna Khata</a></p>
+      <p><b>3. e-Panjiyan DLC:</b> Check exact colony DLC rate before registry.<br><a target="_blank" href="https://epanjiyan.rajasthan.gov.in/public/dlcrate">Open official DLC rate page</a></p>
+      <p><b>4. Rajdharaa GIS:</b> Check master-plan land use and proposed road/scheme layer.<br><a target="_blank" href="https://rajdharaa.rajasthan.gov.in/citizenudh">Open Urban GIS Portal</a></p>
+      <div id="khasraResult" class="muted">Your checklist will appear here.</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Real Jaipur DLC reference rates</h3>
+  <p class="small muted">Residential land DLC rates read from official e-Panjiyan and reported checked 9–15 Dec 2026. Exact rate depends on colony, road width and land use — confirm your exact colony on e-Panjiyan before paying.</p>
+  <div style="overflow:auto"><table><tr><th>Colony / area</th><th>Main road / exterior DLC</th><th>Interior DLC</th><th>Approx. per sq yd</th></tr>
+  <tr><td>Indira Gandhi Nagar, Jagatpura</td><td>₹25,000–30,000 / sq m</td><td>₹20,000 / sq m</td><td>₹16,700–25,100</td></tr>
+  <tr><td>Jagatpura</td><td>₹16,000 / sq m</td><td>₹13,000 / sq m</td><td>₹10,900–13,400</td></tr>
+  <tr><td>Mansarovar</td><td>₹20,000 / sq m</td><td>₹16,000 / sq m</td><td>₹13,400–16,700</td></tr>
+  <tr><td>Prithviraj Nagar</td><td>₹23,000 / sq m</td><td>₹18,000 / sq m</td><td>₹15,100–19,200</td></tr>
+  <tr><td>Vaishali Nagar</td><td>₹43,000 / sq m</td><td>₹30,000 / sq m</td><td>₹25,100–36,000</td></tr>
+  <tr><td>Vidhyadhar Nagar</td><td>₹35,000 / sq m</td><td>₹30,000 / sq m</td><td>₹25,100–29,300</td></tr></table></div>
+  <p class="small">Market asking price is usually higher than DLC. Example reported asking ranges in 2026: Jagatpura about ₹5,000–6,000/sq ft and Ajmer Road about ₹4,200–4,300/sq ft for some properties. Always verify the exact plot, colony approval and seller price.</p>
+  </div>
+</div></section>
+
+<section id="plots" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Plot Board: demo plots with score</h2><p class="muted">Score uses project status, distance, road access, purpose fit and market-price premium over DLC. It is a guide, not a profit guarantee. All plot numbers below are demo samples.</p></div>
+  <div id="plotGrid" class="grid grid3"></div>
+</div></section>
+
+<section id="compareSection" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Plot Compare Board</h2><p class="muted">Tick “Compare” on up to 3 demo plots above.</p></div>
+  <div id="compareBox"><div class="card muted">No plot selected for comparison yet.</div></div>
+</div></section>
+
+<section id="finder"><div class="wrap">
+  <div class="section-head"><h2>Budget Se Plot</h2><p class="muted">This is step 1. After deployment, the chatbot will ask these questions in simple Hindi/English and suggest properties for Airbnb, independent flats, dream house or investment.</p></div>
+  <div class="grid grid2">
+    <div class="card">
+      <label>What do you want?</label>
+      <select id="purpose"><option value="home">Dream house</option><option value="airbnb">Airbnb / rental income</option><option value="flats">Independent flats to build/sell</option><option value="investment">Investment plot</option></select>
+      <label>Your total budget (₹ lakh)</label>
+      <input id="budget" type="number" value="60" min="5">
+      <label>Preferred side of Jaipur</label>
+      <select id="side"><option value="all">Any side</option><option value="south">South — Tonk Road / Jagatpura / Sitapura</option><option value="west">West — Ajmer Road / Kalwar Road</option><option value="east">East — Agra Road / Bassi</option><option value="north">North — Vidhyadhar Nagar / Delhi Road</option></select>
+      <p><button class="btn" onclick="runFinder()">Show best matches</button></p>
+      <p class="small muted">Budget should include registry/stamp duty. We estimate it in the result.</p>
+    </div>
+    <div class="card"><h3>Your matches</h3><div id="finderResult" class="muted">Choose purpose and budget, then tap “Show best matches”.</div></div>
+  </div>
+</div></section>
+
+<section id="calculator" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Rate Board: DLC rate vs market price</h2><p class="muted"><b>DLC rate</b> is the government minimum rate for stamp duty. <b>Market price</b> is what the seller actually asks, usually higher. Our suggestion uses both — never DLC alone.</p></div>
+  <div class="grid grid2">
+    <div class="card">
+      <label>Plot size (square yard / gaj)</label><input id="calcArea" type="number" value="200">
+      <label>Government DLC rate (₹ per sq yd) — check on e-Panjiyan</label><input id="calcDlc" type="number" value="18000">
+      <label>Seller asking market rate (₹ per sq yd)</label><input id="calcMarket" type="number" value="30000">
+      <label>Buyer type for stamp-duty estimate</label>
+      <select id="calcBuyer"><option value="man">Man / joint buyers — approx. 6% duty + surcharge + 1% registration</option><option value="woman">Woman buying alone — approx. 5% duty + surcharge + 1% registration</option></select>
+      <p><button class="btn" onclick="runCalculator()">Calculate total cost</button></p>
+      <p class="small muted">Estimate only. Confirm current DLC, surcharge and charges on e-Panjiyan / sub-registrar before registry.</p>
+    </div>
+    <div class="card"><h3>Result</h3><div id="calcResult" class="muted">Enter rates and calculate.</div></div>
+  </div>
+</div></section>
+
+<section id="sell"><div class="wrap">
+  <div class="section-head"><h2>Plot Bechna Hai?</h2><p class="muted">Do not price only by DLC. Buyers pay for location, road, nearby project, documents and demand.</p></div>
+  <div class="grid grid2">
+    <div class="card">
+      <label>Your plot size (sq yd)</label><input id="sellArea" type="number" value="200">
+      <label>DLC rate in your area (₹ per sq yd)</label><input id="sellDlc" type="number" value="18000">
+      <label>Nearby plots are selling at (₹ per sq yd)</label><input id="sellMarket" type="number" value="30000">
+      <label>Upcoming project near your plot</label>
+      <select id="sellProject"><option value="0">No big project / only rumour</option><option value="5">Proposed project</option><option value="10">Approved project</option><option value="15">Under construction project</option></select>
+      <p><button class="btn" onclick="runSeller()">Suggest asking range</button></p>
+    </div>
+    <div class="card"><h3>Suggested range</h3><div id="sellResult" class="muted">Enter details to see a simple asking-price range and document checklist.</div></div>
+  </div>
+</div></section>
+
+<section id="learn" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Pehle Samjho, Phir Kharido</h2></div>
+  <div class="grid grid2">
+    <div>
+      <details open><summary>What is a khasra number?</summary><p>Every field/plot in a village revenue map has a number. That is the khasra number. The number in the seller’s papers, jamabandi and Bhu Naksha map must match. If it does not match, stop and verify.</p></details>
+      <details><summary>What is DLC rate?</summary><p>DLC is the government’s minimum rate for stamp duty. If you buy below DLC value, stamp duty is still charged on DLC value. DLC is not the market price.</p></details>
+      <details><summary>Why is market price higher than DLC?</summary><p>Because buyers also pay for road, location, nearby metro/project, colony development, demand and documents. That is why our score checks the premium over DLC.</p></details>
+      <details><summary>Proposed, approved and under construction — what is the difference?</summary><p><b>Proposed:</b> idea/plan, may change. <b>Approved:</b> government approval given. <b>Under construction:</b> work has started. Never pay a big premium for a rumour.</p></details>
+    </div>
+    <div class="card steps"><h3>Safe buying steps</h3>
+      <div class="step"><span class="stepnum"></span><div><b>Check the plot on map</b><br><span class="muted">Khasra, road access, nearby project and distance.</span></div></div>
+      <div class="step"><span class="stepnum"></span><div><b>Check papers</b><br><span class="muted">Jamabandi, registry chain, mutation, JDA/RERA approval where applicable.</span></div></div>
+      <div class="step"><span class="stepnum"></span><div><b>Check DLC + market price</b><br><span class="muted">Total cost with stamp duty, not only seller price.</span></div></div>
+      <div class="step"><span class="stepnum"></span><div><b>Visit and measure</b><br><span class="muted">See the real plot, road width and neighbours. Take a lawyer’s help before advance.</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="admin"><div class="wrap">
+  <div class="section-head"><h2>Site Office: admin demo</h2><p class="muted">For Dhruv/admin use in demo. Added items save in this browser only. Real version will use a database and verification before publishing.</p></div>
+  <div class="grid grid2">
+    <div class="card">
+      <label>Name</label><input id="adminName" placeholder="Example: New 60 ft sector road, Shivdaspura">
+      <label>Type</label><select id="adminType"><option value="road">Road</option><option value="metro">Metro</option><option value="township">Township / City</option><option value="industrial">Industrial</option><option value="plot">Plot</option></select>
+      <label>Status</label><select id="adminStatus"><option>Proposed</option><option>Approved</option><option>Under construction</option><option>Completed</option><option>Only reported</option></select>
+      <label>Latitude, Longitude</label><input id="adminLatLng" placeholder="26.8000, 75.8000">
+      <label>Source link / note</label><textarea id="adminNote" placeholder="Official source link and date. No source = do not publish."></textarea>
+      <p><button class="btn" onclick="addAdminItem()">Add to demo map/list</button> <button class="btn light" onclick="exportData()">Export JSON</button></p>
+    </div>
+    <div class="card"><h3>Added in this browser</h3><div id="adminList" class="muted">Nothing added yet.</div></div>
+  </div>
+</div></section>
+
+<section id="sources" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Sarkari Source Board</h2><p class="muted">Every real project, khasra and DLC rate must carry source + date. If source is not clear, we will mark it “not confirmed”.</p></div>
+  <div class="grid grid3">
+    <div class="card"><h3>JDA Jaipur</h3><p>Master plan, sector roads, approved schemes, upcoming projects.</p><a target="_blank" href="https://jdaservice.rajasthan.gov.in/pdf/others/ALL_UPCOMING_PROJECTS_JDA.pdf">JDA upcoming projects PDF</a></div>
+    <div class="card"><h3>Rajdharaa / Urban GIS</h3><p>Master-plan land use, proposed roads, khasra and scheme layers.</p><a target="_blank" href="https://rajdharaa.rajasthan.gov.in/citizenudh">Open Urban GIS Portal</a></div>
+    <div class="card"><h3>Bhu Naksha + Apna Khata</h3><p>Khasra map and jamabandi record.</p><a target="_blank" href="https://bhunaksha.rajasthan.gov.in/">Bhu Naksha</a> · <a target="_blank" href="https://apnakhata.rajasthan.gov.in/">Apna Khata</a></div>
+    <div class="card"><h3>e-Panjiyan</h3><p>Official DLC rate and registration information.</p><a target="_blank" href="https://epanjiyan.rajasthan.gov.in/">Open e-Panjiyan</a></div>
+    <div class="card"><h3>Rajasthan RERA</h3><p>Registered plotted/housing projects and promoter status.</p><a target="_blank" href="https://rera.rajasthan.gov.in/">Open RERA Rajasthan</a></div>
+    <div class="card"><h3>RIICO</h3><p>Industrial areas and industrial plot allotment/auction.</p><a target="_blank" href="https://riico.rajasthan.gov.in/">Open RIICO</a></div>
+  </div>
+  <div class="result warn"><b>Important:</b> This website gives information and guidance. It is not legal, tax or investment advice and does not guarantee profit. Before paying advance, verify title, khasra, land use, approvals and DLC from official records and a qualified lawyer.</div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Gulabi Naksha</b> — Demo by Dhruv Mathur<br>
+  <span class="small">Jaipur + outer urban Jaipur · Plots · DLC vs market price · Upcoming projects · Buy/sell guidance<br>Next after deployment: Hindi/English chatbot for budget-based property suggestions.</span>
+</div></footer>
+
+<div class="modal" id="detailModal"><div class="modal-box"><button class="close" onclick="closeModal()">×</button><div id="detailBody"></div></div></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+const projects=[
+{id:'metro2',name:'Jaipur Metro Phase-2',type:'metro',status:'Approved',color:'#175cd3',coords:[[26.775,75.845],[26.79,75.835],[26.824,75.812],[26.855,75.79],[26.885,75.80],[26.905,75.815],[26.955,75.79],[26.985,75.765],[27.02,75.78]],summary:'41 km, 36 stations, Prahladpura to Todi Mod. Target September 2031.',benefit:'Best for homes, rental flats and Airbnb near stations on Tonk Road, airport, SMS, Ambabari and Vidhyadhar Nagar side.',risk:'Long timeline. Pay premium only near confirmed station areas, not on rumour.',source:'Union Cabinet approval reported Apr 2026',sourceUrl:'https://www.business-standard.com/india-news/cabinet-approves-rs-13037-crore-jaipur-metro-phase-2-expansion-126040800983_1.html',date:'Checked 25 Dec 2026'},
+{id:'north-ring',name:'Jaipur North Ring Road',type:'road',status:'Proposed — approval sought',color:'#d99a00',coords:[[26.82,75.98],[26.92,75.95],[27.02,75.88],[27.06,75.78],[27.02,75.66],[26.94,75.56]],summary:'Northern ring road completing Jaipur ring. State sought final DPR/cabinet approval in Dec 2026; Sep 2028 completion was requested, not confirmed.',benefit:'Outer urban plots near interchanges can benefit if approved and built.',risk:'Not approved yet. Do not pay full “ring road price” today. Check acquisition alignment.',source:'Rajasthan govt meeting reports, Dec 2026',sourceUrl:'https://jarwalnews.com/jaipur-northern-ring-road-approval-target/',date:'Checked 25 Dec 2026'},
+{id:'sanganer-elevated',name:'Sanganer Elevated Road',type:'road',status:'Under construction',color:'#146c43',coords:[[26.815,75.785],[26.795,75.775],[26.77,75.765]],summary:'Sanganer flyover to Malpura Gate elevated road; work reported started Mar 2026, about 30 months.',benefit:'Tonk Road / Sanganer connectivity and rental demand can improve.',risk:'Construction traffic and exact access points matter. Visit the site.',source:'Jaipur flyover status reports, Dec 2026',sourceUrl:'https://housdy.com/blog/jaipur-flyovers-elevated-roads-2026',date:'Checked 25 Dec 2026'},
+{id:'jhalana-elevated',name:'Jhalana Bypass Elevated Road',type:'road',status:'Approved — start not confirmed',color:'#175cd3',coords:[[26.86,75.83],[26.845,75.86],[26.825,75.885]],summary:'Aranya Bhavan to Jagatpura ROB, 4.4 km elevated road approved by JDA; start not confirmed in reports.',benefit:'Jagatpura / Jhalana side connectivity for homes and rental flats.',risk:'Approved does not mean built. Check tender/work order before paying premium.',source:'Jaipur flyover status reports, Dec 2026',sourceUrl:'https://housdy.com/blog/jaipur-flyovers-elevated-roads-2026',date:'Checked 25 Dec 2026'},
+{id:'hitech',name:'Hi-Tech City, Padasoli (Bassi)',type:'township',status:'Only reported / proposed',color:'#b42318',coords:[[26.83,76.02]],summary:'Reported 1,698 hectare Hi-Tech City near Padasoli, Bassi. Official notification/site allotment not found in research.',benefit:'If notified and built, east Jaipur/Bassi land demand can change.',risk:'High rumour risk today. Treat as watchlist, not confirmed project.',source:'Newspaper plan report, 19 Dec 2026; no notification found',sourceUrl:'https://agrizameen.com/blogs/future-jaipur-plan-7000-sq-km-hi-tech-city-medicity-land-pooling.html',date:'Checked 25 Dec 2026'},
+{id:'medicity',name:'Medicity, Ajmer Highway side',type:'township',status:'Only reported / proposed',color:'#b42318',coords:[[26.90,75.62]],summary:'Reported Medicity sites on Jaipur–Ajmer highway side (Gedha, Dahmi Kalan, Chhitroli). No JDA allotment order found in research.',benefit:'Hospital/medical hub can support rental flats and Airbnb for patients/families if confirmed.',risk:'Site not confirmed. Do not buy only on Medicity name.',source:'Newspaper plan report, 19 Dec 2026; no allotment order found',sourceUrl:'https://agrizameen.com/blogs/future-jaipur-plan-7000-sq-km-hi-tech-city-medicity-land-pooling.html',date:'Checked 25 Dec 2026'},
+{id:'land-pooling',name:'JDA Land Pooling — Shivdaspura / Tonk Road side',type:'township',status:'Work reported under way',color:'#146c43',coords:[[26.735,75.82]],summary:'Land pooling schemes reported on Tonk Road at Shivdaspura and Diggi–Malpura road side, about 330 hectares combined in report.',benefit:'South Jaipur growth corridor for plotted development and future homes.',risk:'Check scheme approval, land use, conversion and exact khasra before buying.',source:'Future Jaipur plan report, Dec 2026',sourceUrl:'https://agrizameen.com/blogs/future-jaipur-plan-7000-sq-km-hi-tech-city-medicity-land-pooling.html',date:'Checked 25 Dec 2026'},
+{id:'demo-60ft',name:'Example: 60 ft Sector Road (demo layer)',type:'road',status:'Demo example only',color:'#6941c6',coords:[[26.75,75.80],[26.74,75.84],[26.725,75.875]],summary:'This dashed line only shows how a future 60 ft road will appear. It is not a real road claim.',benefit:'Plots near a real approved 60 ft road usually get better access and demand.',risk:'In real data, road width, alignment and approval must come from JDA master/zonal/sector plan.',source:'Demo layer by Gulabi Naksha',sourceUrl:'#sources',date:'Demo'}
+];
+const plots=[
+{id:'p1',name:'Demo Plot A — Shivdaspura, Tonk Road side',side:'south',lat:26.738,lng:75.825,size:200,dlc:14000,market:24000,project:'Land pooling + Metro Phase-2 corridor',distance:2.2,statusScore:16,road:'Near main corridor (demo)',best:['home','investment','flats'],why:'South growth side, future township demand, price premium is moderate in demo data.',risk:'Verify JDA scheme, conversion, khasra and exact road before real purchase.'},
+{id:'p2',name:'Demo Plot B — Jagatpura side',side:'south',lat:26.822,lng:75.875,size:180,dlc:22000,market:38000,project:'Jhalana elevated road (approved)',distance:1.4,statusScore:18,road:'Good city access (demo)',best:['home','airbnb','flats'],why:'Near education/hospital/city demand; suitable for rental flats and Airbnb in demo logic.',risk:'Market premium is high; negotiate and check approved colony/RERA.'},
+{id:'p3',name:'Demo Plot C — Ajmer Road / Bagru side',side:'west',lat:26.885,lng:75.60,size:250,dlc:11000,market:19000,project:'Medicity reported + Ajmer Road growth',distance:3.5,statusScore:7,road:'Highway side (demo)',best:['investment','flats'],why:'Lower entry price in demo data; benefit depends on confirmed projects.',risk:'Medicity is only reported. Do not pay confirmed-project price.'},
+{id:'p4',name:'Demo Plot D — Kalwar Road side',side:'west',lat:26.955,lng:75.68,size:220,dlc:12000,market:21000,project:'North Ring Road proposed side',distance:2.8,statusScore:10,road:'Developing road side (demo)',best:['home','investment'],why:'Outer urban home/investment option if ring road approval comes.',risk:'Ring road approval pending; check alignment/acquisition.'},
+{id:'p5',name:'Demo Plot E — Bassi / Agra Road side',side:'east',lat:26.835,lng:76.00,size:300,dlc:9000,market:16000,project:'Hi-Tech City reported',distance:2.0,statusScore:6,road:'Agra Road side (demo)',best:['investment'],why:'Low demo entry price, high upside only if Hi-Tech City is notified.',risk:'Highest rumour risk. Watchlist only until official notification.'},
+{id:'p6',name:'Demo Plot F — Vidhyadhar Nagar side',side:'north',lat:26.985,lng:75.775,size:160,dlc:26000,market:45000,project:'Metro Phase-2 north side',distance:0.9,statusScore:20,road:'Developed area (demo)',best:['home','airbnb','flats'],why:'Metro + developed north Jaipur demand; good for flats/rental in demo logic.',risk:'Price already high; return depends on rent/resale, not only metro news.'},
+{id:'p7',name:'Demo Plot G — Sitapura / Airport side',side:'south',lat:26.795,lng:75.825,size:200,dlc:20000,market:34000,project:'Metro Phase-2 + industrial/airport demand',distance:1.1,statusScore:19,road:'Industrial + airport access (demo)',best:['airbnb','flats','investment'],why:'Jobs, airport and metro support rental/Airbnb demand in demo logic.',risk:'Check industrial/residential land use and noise/access.'},
+{id:'p8',name:'Demo Plot H — Mansarovar extension side',side:'west',lat:26.865,lng:75.735,size:190,dlc:24000,market:40000,project:'Existing city demand + elevated road benefit',distance:2.4,statusScore:15,road:'Developed colony side (demo)',best:['home','airbnb'],why:'Family home and rental demand in developed side.',risk:'Premium already priced in; compare ready options.'}
+];
+let map,layers=[],compareSet=new Set(),adminItems=JSON.parse(localStorage.getItem('jlgAdmin')||'[]');
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹'+Math.round(n).toLocaleString('en-IN');
+const lakh=n=>'₹'+(n/100000).toFixed(1)+' lakh';
+function plotScore(p,purpose){
+  let s=35+p.statusScore;
+  s+=Math.max(0,18-p.distance*4);
+  const premium=p.market/p.dlc;
+  s+=premium<1.5?16:premium<1.8?12:premium<2.1?7:2;
+  if(purpose&&p.best.includes(purpose))s+=10;
+  return Math.max(5,Math.min(98,Math.round(s)));
+}
+function statusTag(status){
+  const c=status.includes('Under')||status.includes('Work')?'':status.includes('Approved')?'blue':status.includes('Only')?'red':status.includes('Demo')?'purple':'amber';
+  return `<span class="tag ${c}">${status}</span>`;
+}
+function initMap(){
+  if(!window.L){document.getElementById('map').innerHTML='<div style="padding:24px">Map could not load. Please check internet. Plot and project lists below still work.</div>';return;}
+  map=L.map('map').setView([26.88,75.82],11);
+  const street=L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap contributors'});
+  const sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{attribution:'Esri World Imagery'});
+  street.addTo(map);L.control.layers({'Street map':street,'Satellite':sat}).addTo(map);
+  drawLayers('all');
+}
+function drawLayers(filter){
+  if(!map)return;
+  layers.forEach(l=>map.removeLayer(l));layers=[];
+  projects.filter(p=>filter==='all'||p.type===filter).forEach(p=>{
+    let layer;
+    if(p.coords.length>1){layer=L.polyline(p.coords,{color:p.color,weight:5,opacity:.9,dashArray:p.id==='demo-60ft'?'8 8':null});}
+    else{layer=L.circleMarker(p.coords[0],{color:p.color,fillColor:p.color,fillOpacity:.85,radius:11});}
+    layer.bindPopup(`<b>${p.name}</b><br>${p.status}<br>${p.summary}<br><a href="${p.sourceUrl}" target="_blank">Source</a>`);
+    layer.on('click',()=>showProject(p.id));layer.addTo(map);layers.push(layer);
+  });
+  if(filter==='all'||filter==='plot'){
+    plots.forEach(p=>{
+      const d=0.0035;
+      const poly=L.polygon([[p.lat-d,p.lng-d],[p.lat-d,p.lng+d],[p.lat+d,p.lng+d],[p.lat+d,p.lng-d]],{color:'#6941c6',weight:2,fillOpacity:.28});
+      poly.bindPopup(`<b>${p.name}</b><br>Demo plot — sample numbers<br>Score ${plotScore(p)}/100`);
+      poly.on('click',()=>showPlot(p.id));poly.addTo(map);layers.push(poly);
+    });
+  }
+  adminItems.forEach(a=>{
+    if(filter!=='all'&&a.type!==filter)return;
+    const m=L.marker([a.lat,a.lng]).bindPopup(`<b>${esc(a.name)}</b><br>${esc(a.status)}<br>${esc(a.note||'')}`);m.addTo(map);layers.push(m);
+  });
+}
+function renderProjects(){
+  document.getElementById('projectList').innerHTML=projects.map(p=>`
+  <article class="card"><div class="row"><h3>${p.name}</h3>${statusTag(p.status)}</div>
+  <p>${p.summary}</p><p><b>Benefit:</b> ${p.benefit}</p><p><b>Risk:</b> ${p.risk}</p>
+  <p class="small muted">Source: ${p.source} · ${p.date} · <a href="${p.sourceUrl}" target="_blank">Open source</a></p>
+  <button class="btn small light" onclick="focusProject('${p.id}')">See on map</button></article>`).join('');
+}
+function renderPlots(){
+  document.getElementById('plotGrid').innerHTML=plots.map(p=>{
+    const total=p.size*p.market, premium=((p.market/p.dlc-1)*100).toFixed(0);
+    return `<article class="card plot-card" onclick="showPlot('${p.id}')">
+    <div class="row"><div><span class="tag purple">Demo plot</span><span class="tag grey">Khasra: demo only</span><h3>${p.name}</h3></div><div class="score">${plotScore(p)}</div></div>
+    <div class="price">${lakh(total)} <span class="small muted">demo asking total</span></div>
+    <div class="kv">
+      <div><span>Size</span><b>${p.size} sq yd</b></div><div><span>Market rate (demo)</span><b>${inr(p.market)}/sq yd</b></div>
+      <div><span>DLC rate (demo)</span><b>${inr(p.dlc)}/sq yd</b></div><div><span>Premium over DLC</span><b>${premium}%</b></div>
+      <div><span>Nearby project</span><b>${p.project}</b></div><div><span>Distance</span><b>${p.distance} km (demo)</b></div>
+    </div>
+    <p><b>Why:</b> ${p.why}</p><p class="small"><b>Risk:</b> ${p.risk}</p>
+    <label onclick="event.stopPropagation()"><input type="checkbox" style="width:auto" ${compareSet.has(p.id)?'checked':''} onchange="toggleCompare('${p.id}',this.checked)"> Compare this plot</label>
+    </article>`}).join('');
+}
+function focusProject(id){
+  const p=projects.find(x=>x.id===id);if(!p||!map)return;
+  document.getElementById('mapSection').scrollIntoView({behavior:'smooth'});
+  const c=p.coords[Math.floor(p.coords.length/2)];setTimeout(()=>map.setView(c,12),350);
+}
+function showProject(id){
+  const p=projects.find(x=>x.id===id);if(!p)return;
+  openModal(`<span class="tag">${p.type}</span>${statusTag(p.status)}<h2>${p.name}</h2><p>${p.summary}</p>
+  <div class="result"><b>How it can help buyers/sellers:</b><br>${p.benefit}</div>
+  <div class="result warn"><b>Risk / check first:</b><br>${p.risk}</div>
+  <p class="small muted">Source: ${p.source} · ${p.date}<br><a href="${p.sourceUrl}" target="_blank">Open source</a></p>
+  <button class="btn" onclick="closeModal();focusProject('${p.id}')">See on map</button>`);
+}
+function showPlot(id){
+  const p=plots.find(x=>x.id===id);if(!p)return;
+  const total=p.size*p.market,dlcValue=p.size*p.dlc,premium=((p.market/p.dlc-1)*100).toFixed(0);
+  openModal(`<span class="tag purple">Demo plot — sample numbers</span><span class="tag red">Do not buy on demo data</span>
+  <h2>${p.name}</h2><p class="muted">Real version will show verified khasra number, village/tehsil, jamabandi link, official DLC rate with date, seller asking price and source.</p>
+  <div class="kv">
+    <div><span>Score</span><b>${plotScore(p)}/100</b></div><div><span>Size</span><b>${p.size} sq yd</b></div>
+    <div><span>Demo market total</span><b>${lakh(total)}</b></div><div><span>Demo DLC value</span><b>${lakh(dlcValue)}</b></div>
+    <div><span>Premium over DLC</span><b>${premium}%</b></div><div><span>Road/access</span><b>${p.road}</b></div>
+    <div><span>Nearby project</span><b>${p.project}</b></div><div><span>Distance</span><b>${p.distance} km (demo)</b></div>
+  </div>
+  <div class="result"><b>Why this can be good:</b><br>${p.why}</div>
+  <div class="result warn"><b>Check before advance:</b><br>${p.risk}<br>Verify khasra in Bhu Naksha, owner in jamabandi, land use in master plan, JDA/RERA approval and DLC on e-Panjiyan.</div>
+  <p><button class="btn" onclick="printReport('${p.id}')">Print / PDF report</button> <button class="btn light" onclick="closeModal()">Close</button></p>`);
+}
+function openModal(html){document.getElementById('detailBody').innerHTML=html;document.getElementById('detailModal').classList.add('open');}
+function closeModal(){document.getElementById('detailModal').classList.remove('open');}
+function printReport(id){showPlot(id);setTimeout(()=>window.print(),250);}
+function toggleCompare(id,checked){
+  if(checked){if(compareSet.size>=3){alert('Compare maximum 3 plots.');renderPlots();return;}compareSet.add(id);}else compareSet.delete(id);
+  renderCompare();
+}
+function renderCompare(){
+  const box=document.getElementById('compareBox');
+  if(!compareSet.size){box.innerHTML='<div class="card muted">No plot selected for comparison yet.</div>';return;}
+  const rows=[...compareSet].map(id=>plots.find(p=>p.id===id));
+  box.innerHTML=`<div style="overflow:auto"><table><tr><th>Point</th>${rows.map(p=>`<th>${p.name}</th>`).join('')}</tr>
+  <tr><td>Score</td>${rows.map(p=>`<td><b>${plotScore(p)}/100</b></td>`).join('')}</tr>
+  <tr><td>Demo total asking</td>${rows.map(p=>`<td>${lakh(p.size*p.market)}</td>`).join('')}</tr>
+  <tr><td>Market / DLC (demo)</td>${rows.map(p=>`<td>${inr(p.market)} / ${inr(p.dlc)} per sq yd</td>`).join('')}</tr>
+  <tr><td>Nearby project</td>${rows.map(p=>`<td>${p.project} (${p.distance} km)</td>`).join('')}</tr>
+  <tr><td>Best for</td>${rows.map(p=>`<td>${p.best.join(', ')}</td>`).join('')}</tr>
+  <tr><td>Main risk</td>${rows.map(p=>`<td>${p.risk}</td>`).join('')}</tr></table></div>`;
+}
+function stampEstimate(value,buyer){
+  const dutyRate=buyer==='woman'?0.05:0.06;
+  const surcharge=value<=1000000?0.30:0.33;
+  return value*(dutyRate*(1+surcharge)+0.01);
+}
+function runFinder(){
+  const purpose=document.getElementById('purpose').value;
+  const budget=+document.getElementById('budget').value*100000;
+  const side=document.getElementById('side').value;
+  let list=plots.filter(p=>(side==='all'||p.side===side)).map(p=>{
+    const price=p.size*p.market,total=price+stampEstimate(Math.max(price,p.size*p.dlc),'man');
+    return {...p,price,total,fit:plotScore(p,purpose)-(total>budget?25:0)};
+  }).sort((a,b)=>b.fit-a.fit).slice(0,3);
+  document.getElementById('finderResult').innerHTML=list.map((p,i)=>`
+    <div class="result ${p.total>budget?'warn':''}"><b>${i+1}. ${p.name}</b> · Score ${plotScore(p,purpose)}/100<br>
+    Demo asking: <b>${lakh(p.price)}</b> · Estimated total with stamp/registration: <b>${lakh(p.total)}</b> ${p.total>budget?'(above your budget)':'(within budget)'}<br>
+    <span class="small">${p.why}<br><b>Risk:</b> ${p.risk}</span><br>
+    <button class="btn small" onclick="showPlot('${p.id}')">See details</button></div>`).join('')
+    +'<p class="small muted">Demo matches only. Real chatbot will use verified plots, real asking price, DLC and project status.</p>';
+}
+function runCalculator(){
+  const area=+document.getElementById('calcArea').value,dlc=+document.getElementById('calcDlc').value,market=+document.getElementById('calcMarket').value,buyer=document.getElementById('calcBuyer').value;
+  if(!area||!dlc||!market){document.getElementById('calcResult').innerHTML='<div class="result danger">Please enter area, DLC rate and market rate.</div>';return;}
+  const dlcValue=area*dlc,marketValue=area*market,taxBase=Math.max(dlcValue,marketValue),tax=stampEstimate(taxBase,buyer),premium=((market/dlc-1)*100).toFixed(0);
+  document.getElementById('calcResult').innerHTML=`<div class="result">
+  DLC value: <b>${lakh(dlcValue)}</b><br>Seller market value: <b>${lakh(marketValue)}</b><br>
+  Market premium over DLC: <b>${premium}%</b><br>Stamp duty + registration estimate: <b>${lakh(tax)}</b><br>
+  <span style="font-size:20px">Total estimated cost: <b>${lakh(marketValue+tax)}</b></span></div>
+  <p class="small muted">Duty is estimated on higher of DLC value and market value. Confirm exact DLC and charges on e-Panjiyan before registry.</p>`;
+}
+function runSeller(){
+  const area=+document.getElementById('sellArea').value,dlc=+document.getElementById('sellDlc').value,market=+document.getElementById('sellMarket').value,boost=+document.getElementById('sellProject').value;
+  if(!area||!dlc||!market){document.getElementById('sellResult').innerHTML='<div class="result danger">Please enter all details.</div>';return;}
+  const low=market*(1+boost/100)*0.97,high=market*(1+boost/100)*1.05;
+  document.getElementById('sellResult').innerHTML=`<div class="result">Suggested asking range (guide):<br><span style="font-size:22px"><b>${inr(low)} – ${inr(high)} per sq yd</b></span><br>
+  Total for ${area} sq yd: <b>${lakh(area*low)} – ${lakh(area*high)}</b><br>
+  <span class="small">DLC value is ${lakh(area*dlc)}. Buyers will compare your price with nearby market plots, documents, road and project status.</span></div>
+  <p><b>Keep ready:</b> jamabandi, registry chain, mutation, khasra map, JDA/RERA approval if applicable, DLC print and clear photos/video of plot and road.</p>`;
+}
+function addAdminItem(){
+  const name=document.getElementById('adminName').value.trim();
+  const type=document.getElementById('adminType').value;
+  const status=document.getElementById('adminStatus').value;
+  const parts=document.getElementById('adminLatLng').value.split(',').map(x=>parseFloat(x));
+  const note=document.getElementById('adminNote').value.trim();
+  if(!name||parts.length!==2||isNaN(parts[0])||isNaN(parts[1])){alert('Please enter name and latitude, longitude. Example: 26.8000, 75.8000');return;}
+  if(!note){alert('Source note is compulsory. No source = do not publish.');return;}
+  adminItems.push({name,type,status,lat:parts[0],lng:parts[1],note});
+  localStorage.setItem('jlgAdmin',JSON.stringify(adminItems));
+  renderAdmin();drawLayers('all');alert('Added to demo map/list in this browser.');
+}
+function renderAdmin(){
+  document.getElementById('adminList').innerHTML=adminItems.length?adminItems.map((a,i)=>`<p><b>${esc(a.name)}</b><br><span class="small">${esc(a.type)} · ${esc(a.status)} · ${a.lat}, ${a.lng}<br>${esc(a.note)}</span><br><button class="btn small light" onclick="removeAdmin(${i})">Remove</button></p>`).join(''):'Nothing added yet.';
+}
+function removeAdmin(i){adminItems.splice(i,1);localStorage.setItem('jlgAdmin',JSON.stringify(adminItems));renderAdmin();drawLayers('all');}
+function exportData(){
+  const data=JSON.stringify({projects,plots,adminItems},null,2);
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/json'}));a.download='gulabi-naksha-demo-data.json';a.click();
+}
+
+function runKhasraCheck(){
+  const d=document.getElementById('khDistrict').value.trim()||'Jaipur';
+  const t=document.getElementById('khTehsil').value.trim();
+  const v=document.getElementById('khVillage').value.trim();
+  const k=document.getElementById('khNumber').value.trim();
+  const c=document.getElementById('khColony').value.trim();
+  if(!t||!v||!k){document.getElementById('khasraResult').innerHTML='<div class="result danger">Please enter tehsil, village and the real khasra number from the papers. Without these, correct verification is not possible.</div>';return;}
+  document.getElementById('khasraResult').innerHTML=`<div class="result"><b>Check this exact plot:</b><br>District: ${esc(d)}<br>Tehsil: ${esc(t)}<br>Village: ${esc(v)}<br>Khasra No.: <b>${esc(k)}</b>${c?'<br>Colony for DLC: '+esc(c):''}<br><br>
+  1. On Bhu Naksha, select ${esc(d)} → ${esc(t)} → RI/Halka → ${esc(v)} and search Plot No. <b>${esc(k.split('/')[0])}</b>.<br>
+  2. On Apna Khata, match the same khasra in jamabandi and confirm seller name.<br>
+  3. On e-Panjiyan, confirm DLC for ${esc(c||'the exact colony')}.<br>
+  4. On Rajdharaa GIS, check land use and proposed road.<br>
+  <b>If any number/name does not match, do not pay advance.</b></div>`;
+}
+
+let hindi=false;
+function toggleLang(){
+  hindi=!hindi;
+  document.querySelectorAll('[data-en]').forEach(el=>el.textContent=hindi?el.dataset.hi:el.dataset.en);
+  document.getElementById('langBtn').textContent=hindi?'English':'हिन्दी';
+}
+document.querySelectorAll('#filters .chip').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('#filters .chip').forEach(b=>b.classList.remove('active'));btn.classList.add('active');drawLayers(btn.dataset.filter);
+}));
+document.getElementById('detailModal').addEventListener('click',e=>{if(e.target.id==='detailModal')closeModal();});
+initMap();renderProjects();renderPlots();renderAdmin();runCalculator();
+</script>
+</body>
+</html>
