@@ -40,6 +40,14 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:2000;padding:18px;overflow:auto}.modal.open{display:block}.modal-box{background:#fff;max-width:760px;margin:28px auto;border-radius:22px;padding:24px}.close{float:right;border:0;background:#eef2f0;border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer}
 @media(max-width:850px){.grid3,.grid2,.trust{grid-template-columns:1fr}.navlinks{display:none}#map{height:430px}.hero{padding-top:38px}}
 
+/* Jagatpura pilot */
+.pilot-card{border:2px dashed #b7791f;border-top:6px solid #b7791f}
+.pilot-stamp{display:inline-block;transform:rotate(-2deg);border:2.5px solid #146c43;color:#146c43;border-radius:6px;padding:3px 9px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;font-size:12px;background:#eefaf2}
+.pocket-rate{display:none;margin-top:12px;background:#fff8ec;border:1.5px dashed #b7791f;border-radius:14px;padding:13px}
+.pocket-rate.open{display:block}
+.pilot-note{background:#fff4cc;border:1.5px dashed #b7791f;border-radius:16px;padding:16px;margin:16px 0}
+.pilot-card .kv div{background:#fff8ec}
+.pilot-check{font-size:13px;background:#fff1f0;border-radius:12px;padding:10px 12px;margin-top:10px}
 /* Naksha Dost chatbot */
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 #chatFab{position:fixed;right:16px;bottom:16px;z-index:1500;border:2px solid var(--amber);background:var(--green);color:#fff;border-radius:999px;padding:13px 18px;font:inherit;font-weight:850;cursor:pointer;box-shadow:0 12px 30px rgba(61,15,24,.35)}
@@ -70,10 +78,10 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 <body>
 <header><div class="nav">
   <div class="logo"><span class="logo-mark">⌖</span><span>Gulabi Naksha</span></div>
-  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
+  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Faydemand Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
   <button class="btn small light" id="langBtn" onclick="toggleLang()">हिन्दी</button>
 </div></header>
-<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data.</div>
+<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura Faydemand Plot Board</b> below is a beneficial-pocket guide only — <b>ye bikau plot ki list nahi hai</b>.</div>
 
 <div class="hero"><div class="wrap">
   <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
@@ -157,6 +165,18 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 <section id="plots" style="background:#fff"><div class="wrap">
   <div class="section-head"><h2>Plot Board: demo plots with score</h2><p class="muted">Score uses project status, distance, road access, purpose fit and market-price premium over DLC. It is a guide, not a profit guarantee. All plot numbers below are demo samples.</p></div>
   <div id="plotGrid" class="grid grid3"></div>
+</div></section>
+
+
+<section id="pilotJagatpura"><div class="wrap">
+  <div class="section-head"><h2>Jagatpura Faydemand Plot Board</h2>
+  <p class="muted">Jagatpura / Indira Gandhi Nagar me aane wale time me <b>faydemand ho sakne wale plot pockets</b> — upcoming project, demand aur location ke hisaab se.</p></div>
+  <div class="pilot-note"><b>⚠️ Ye bikau plot ki list nahi hai — faydemand area/pocket guide hai.</b> Yahan koi specific plot bikau ya available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to papers, sector/plot number, approval aur rate seller se verify karo.
+  <br><b>Rate kab dikhega?</b> Pehle sirf fayda aur risk dekho. Kisi pocket par <b>“Rate dekho”</b> click karoge tab <b>DLC rate + market estimate</b> khulega.
+  <br><b>Map note:</b> Site Map par sirf ek <b>approximate beneficial zone</b> circle hai. Kisi plot ka exact point nahi hai.</div>
+  <div id="pilotGrid" class="grid grid3"></div>
+  <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
+  <p class="muted">Sector + plot number allotment/lease papers ya RHB/JDA layout se match · size sq m + sq yd dono clear (gaj confusion khatm) · road width/facing/corner claim sahi · approval/lease/freehold aur transfer charges clear · exact DLC entry e-Panjiyan par + checked date · seller ka rate usi din confirm · project status (approved hai ya sirf proposed) dobara check. Indira Gandhi Nagar Housing Board (RHB) planned colony hai — plot aam taur par <b>sector + plot number</b> se pehchana jata hai, khasra number se nahi.</p></div>
 </div></section>
 
 <section id="compareSection" style="background:#fff"><div class="wrap">
@@ -340,6 +360,12 @@ function drawLayers(filter){
       poly.on('click',()=>showPlot(p.id));poly.addTo(map);layers.push(poly);
     });
   }
+  if(filter==='all'||filter==='plot'){
+    const zone=L.circle([26.822,75.875],{color:'#b7791f',weight:3,dashArray:'8 8',fillColor:'#c9962e',fillOpacity:.14,radius:1200});
+    zone.bindPopup('<b>Jagatpura Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Ye kisi ek plot ka exact point nahi hai.');
+    zone.on('click',()=>document.getElementById('pilotJagatpura').scrollIntoView({behavior:'smooth'}));
+    zone.addTo(map);layers.push(zone);
+  }
   adminItems.forEach(a=>{
     if(filter!=='all'&&a.type!==filter)return;
     const m=L.marker([a.lat,a.lng]).bindPopup(`<b>${esc(a.name)}</b><br>${esc(a.status)}<br>${esc(a.note||'')}`);m.addTo(map);layers.push(m);
@@ -367,6 +393,76 @@ function renderPlots(){
     <label onclick="event.stopPropagation()"><input type="checkbox" style="width:auto" ${compareSet.has(p.id)?'checked':''} onchange="toggleCompare('${p.id}',this.checked)"> Compare this plot</label>
     </article>`}).join('');
 }
+
+const PILOT_DLC={interior:16700,mainLow:20900,mainHigh:25100};
+const pilotPockets=[
+ {id:'main-road',title:'Indira Gandhi Nagar — Main Road Side Pocket',score:88,best:'Independent flats · Home · Investment',
+  why:'Main road access, city connectivity aur rental demand ki wajah se aane wale time me faydemand reh sakta hai. Chaudi road wale plot par flats/home dono ka use asaan hota hai.',
+  project:'Jhalana Bypass Elevated Road + city demand',status:'Elevated road Approved — start not confirmed',
+  risk:'Premium pehle se high ho sakta hai. Road width aur exact location papers/layout se confirm karo; approved project ko bana hua mat samjho.',
+  dlcText:'₹20,900–25,100/sq yd (main road)',dlcLow:20900,dlcHigh:25100,estLow:78000,estHigh:91000},
+ {id:'sector-rhb',title:'Sector 5 / Sector 10 Type RHB Pocket',score:84,best:'Dream house · Independent flats',
+  why:'Planned Housing Board sectors me layout, road aur services comparatively clear hote hain. Family home aur rental flats ke liye steady demand wala pocket hai.',
+  project:'Existing city demand + Jhalana side connectivity',status:'Area developed; elevated road start not confirmed',
+  risk:'Sector ke andar bhi location se rate badal jata hai. Lease/freehold, transfer charges aur plot size papers se verify karo.',
+  dlcText:'₹16,700 interior · ₹20,900–25,100 main road /sq yd',dlcLow:16700,dlcHigh:25100,estLow:72000,estHigh:88000},
+ {id:'rob-jhalana',title:'Jagatpura ROB / Jhalana Elevated Side Pocket',score:82,best:'Investment · Independent flats',
+  why:'Elevated road banne par Jagatpura–Jhalana connectivity behtar hogi, isliye is side ke pockets aane wale time me faydemand ho sakte hain.',
+  project:'Jhalana Bypass Elevated Road (Aranya Bhavan to Jagatpura ROB)',status:'Approved — start not confirmed',
+  risk:'Start confirm nahi hai, isliye confirmed-project wala premium mat do. Tender/work order aur alignment pehle check karo.',
+  dlcText:'Jagatpura general ₹10,900–13,400 · Indira Gandhi Nagar ₹16,700–25,100 /sq yd',dlcLow:10900,dlcHigh:25100,estLow:68000,estHigh:85000},
+ {id:'edu-hospital',title:'Education / Hospital Demand Side Pocket',score:86,best:'Airbnb / rental · Independent flats · Home',
+  why:'Education, hospital aur city demand ke paas rental/Airbnb aur flats ki demand bani rehti hai. Sirf project news par nahi, roz ki demand par fayda hai.',
+  project:'Existing education/hospital/city demand',status:'Demand existing; koi naya project guarantee nahi',
+  risk:'Land use aur colony approval check karo. Airbnb/flats income ki guarantee nahi hai — real rent pehle pata karo.',
+  dlcText:'₹16,700 interior · ₹20,900–25,100 main road /sq yd',dlcLow:16700,dlcHigh:25100,estLow:75000,estHigh:90000},
+ {id:'interior-budget',title:'Interior Budget Pocket',score:76,best:'Dream house · Long-term investment',
+  why:'Main road se andar wale pockets me entry comparatively kam ho sakti hai. Ghar banakar rehne walon ke liye, aur lambe time ke liye, ye pocket faydemand ho sakta hai.',
+  project:'Jagatpura growth + city demand',status:'Growth gradual; koi turant project fayda pakka nahi',
+  risk:'Road, paani, sewer aur daily travel khud jaakar dekho. Sirf sasta dekh kar door/andar ka plot mat lo.',
+  dlcText:'₹16,700/sq yd (interior)',dlcLow:16700,dlcHigh:16700,estLow:63000,estHigh:78000}
+];
+function pilotRateHtml(x){
+  const premLow=Math.round((x.estLow/x.dlcHigh-1)*100),premHigh=Math.round((x.estHigh/x.dlcLow-1)*100);
+  const rows=[115,180,294].map(size=>{
+    const low=size*x.estLow,high=size*x.estHigh;
+    const totalLow=low+stampEstimate(low,'man'),totalHigh=high+stampEstimate(high,'man');
+    return `<div><span>${size} sq yd example total*</span><b>${lakh(totalLow)} – ${lakh(totalHigh)}</b></div>`;
+  }).join('');
+  return `<b>DLC rate:</b> ${x.dlcText}<br>
+  <span class="small muted">Indira Gandhi Nagar DLC e-Panjiyan checked 9 Dec 2026. Exact sector/road ka DLC registry se pehle confirm karo.</span>
+  <div class="kv" style="margin-top:10px">
+    <div><span>Market estimate range</span><b>${inr(x.estLow)}–${inr(x.estHigh)}/sq yd</b></div>
+    <div><span>Premium over DLC (approx)</span><b>${premLow}%–${premHigh}%</b></div>
+    ${rows}
+  </div>
+  <p class="small"><b>Estimate samjho:</b> ye range Dec 2026 ke public asking-price signals (lagbhag ₹63,000–91,000/sq yd) par based hai — kisi specific plot ka rate nahi hai aur koi plot bikau bataya nahi gaya hai. Market estimate DLC se bahut upar hai, isliye budget DLC par nahi, estimate + stamp mila kar banao.</p>
+  <p class="small"><b>Asli plot mile to verify karo:</b> sector + plot number papers/layout se · size sq m + sq yd · road width/facing · approval/lease + transfer charges · exact DLC · seller rate usi din confirm.</p>
+  <p class="small muted">*Example total me stamp/registry estimate (man/joint buyer approx) shamil hai. Exact charges e-Panjiyan par confirm karo.</p>`;
+}
+function togglePocketRate(id,btn){
+  const el=document.getElementById('pocket-rate-'+id);if(!el)return;
+  const open=el.classList.toggle('open');
+  if(btn)btn.textContent=open?'Rate band karo':'Rate dekho — DLC + estimate';
+  if(open&&!el.dataset.done){const x=pilotPockets.find(p=>p.id===id);if(x){el.innerHTML=pilotRateHtml(x);el.dataset.done='1';}}
+}
+function renderPilot(){
+  const el=document.getElementById('pilotGrid');if(!el)return;
+  el.innerHTML=pilotPockets.map(x=>`<article class="card pilot-card">
+    <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
+    <h3 style="margin-top:10px">${esc(x.title)}</h3>
+    <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
+    <p><b>Aane wale time me kyun faydemand:</b> ${esc(x.why)}</p>
+    <div class="kv">
+      <div><span>Nearby project / demand</span><b>${esc(x.project)}</b></div>
+      <div><span>Project status</span><b>${esc(x.status)}</b></div>
+    </div>
+    <div class="pilot-check"><b>⚠️ Risk / dhyaan do:</b> ${esc(x.risk)}</div>
+    <p style="margin-top:12px"><button class="btn small" type="button" onclick="togglePocketRate('${x.id}',this)">Rate dekho — DLC + estimate</button></p>
+    <div class="pocket-rate" id="pocket-rate-${x.id}" aria-live="polite"></div>
+    </article>`).join('');
+}
+
 function focusProject(id){
   const p=projects.find(x=>x.id===id);if(!p||!map)return;
   document.getElementById('mapSection').scrollIntoView({behavior:'smooth'});
@@ -618,6 +714,15 @@ function chatCompute(raw,state){
   if(/dlc|डीएलसी|stamp duty|registry charge/.test(t)){
     return reply('<b>DLC rate</b> sarkar ka minimum rate hai, jis par stamp duty lagti hai. Ye seller ki market price nahi hai — market price aam taur par zyada hoti hai. Isliye hum suggestion me <b>market asking price + DLC premium + stamp estimate</b> teeno dekhte hain, sirf DLC nahi. Exact colony ka DLC e-Panjiyan par confirm karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'calculator\')">Rate Board / calculator</button><button type="button" onclick="chatGo(\'khasra\')">DLC reference table</button></div>');
   }
+  if(/jagatpura|indira gandhi|इंदिरा गांधी|जगतपुरा/.test(t)&&!/khasra|खसरा/.test(t)){
+    const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
+    const pockets=pilotPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
+      <b>Best for:</b> ${esc(x.best)}<br><b>Kyun faydemand:</b> ${esc(x.why)}<br>
+      <b>Nearby:</b> ${esc(x.project)} · <b>Status:</b> ${esc(x.status)}<br><b>Risk:</b> ${esc(x.risk)}
+      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}')">Rate dekho — DLC + estimate</button></div></div>`).join('');
+    return reply(`<b>Jagatpura me plot chahiye</b> to pehle ye <b>faydemand pockets</b> dekho. <b>Ye bikau plot ki list nahi hai</b> — koi specific plot available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to papers se verify karna hoga.${wantsRate?'<br>Rate har pocket ke <b>“Rate dekho”</b> button par milega — DLC rate + market estimate ke saath.':''}${pockets}
+    <div class="chat-actions"><button type="button" onclick="chatGo('pilotJagatpura')">Faydemand Board kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
+  }
   const purpose=chatDetectPurpose(t), side=chatDetectSide(t), budget=chatParseBudget(text);
   if(purpose)st.purpose=purpose;
   if(side)st.side=side;
@@ -683,6 +788,7 @@ function toggleChat(open){
   if(show)setTimeout(()=>document.getElementById('chatInput').focus(),60);
 }
 function chatGo(id){toggleChat(false);const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});}
+function chatPocketRate(id){toggleChat(false);const sec=document.getElementById('pilotJagatpura');if(sec)sec.scrollIntoView({behavior:'smooth'});setTimeout(()=>{const el=document.getElementById('pocket-rate-'+id);if(el&&!el.classList.contains('open'))togglePocketRate(id,el.parentElement.querySelector('button'));if(el)el.scrollIntoView({behavior:'smooth',block:'center'});},450);}
 function chatFocusPlot(id){
   const p=plots.find(x=>x.id===id);if(!p)return;
   toggleChat(false);document.getElementById('mapSection').scrollIntoView({behavior:'smooth'});
@@ -697,7 +803,7 @@ function chatCalcPlot(id){
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleChat(false);});
 
-initMap();renderProjects();renderPlots();renderAdmin();runCalculator();
+initMap();renderProjects();renderPlots();renderPilot();renderAdmin();runCalculator();
 </script>
 </body>
 </html>
