@@ -78,10 +78,10 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 <body>
 <header><div class="nav">
   <div class="logo"><span class="logo-mark">⌖</span><span>Gulabi Naksha</span></div>
-  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#pilotAjmer">Ajmer Board</a><a href="#pilotSikar">Sikar Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
+  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#pilotAjmer">Ajmer Board</a><a href="#pilotSikar">Sikar Board</a><a href="#pilotAgra">Agra Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
   <button class="btn small light" id="langBtn" onclick="toggleLang()">हिन्दी</button>
 </div></header>
-<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura + Ajmer Road + Sikar Road Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
+<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura + Ajmer Road + Sikar Road + Agra Road Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
 
 <div class="hero"><div class="wrap">
   <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
@@ -216,6 +216,19 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
   <div id="sikarGrid" class="grid grid3"></div>
   <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
   <p class="muted">Metro station se exact distance khud map par dekho, seller ke claim par mat jao · society patta hai ya JDA patta — dono ka farak samjho · 90-A/conversion status · VKI side industrial pollution/noise check karo · highway widening/acquisition alignment me plot hai ya nahi · location tag ke peeche distant village to nahi chhupa — map pin, panchayat/JDA area aur papers teeno match karo · Vidhyadhar me sector + JDA Plot No. layout se, village me khasra jamabandi/Bhu Naksha se · exact colony DLC e-Panjiyan par + checked date.</p></div>
+</div></section>
+
+<section id="pilotAgra"><div class="wrap">
+  <div class="section-head"><h2>Agra Road Faydemand Plot Board</h2>
+  <p class="muted">Agra Road / east Jaipur side me aane wale time me <b>faydemand ho sakne wale plot pockets</b> — city-side demand, Bassi town, ring road status aur risk ke hisaab se.</p></div>
+  <div class="pilot-note"><b>⚠️ Ye bikau plot ki list nahi hai — faydemand area/pocket guide hai.</b> Yahan koi specific plot bikau ya available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to khasra, conversion, approval aur rate papers/seller se verify karo.
+  <br><b>Hi-Tech City sach:</b> Padasoli/Bassi side 1,698 hectare Hi-Tech City sirf <b>reported</b> hai (19 Dec 2026). Notification ya JDA order nahi mila — ye <b>watchlist only</b> hai, is par premium mat do.
+  <br><b>Ring Road sach:</b> Southern Ring Road open hai aur Agra Road se judti hai. Northern Ring Road ka east end Bassi side proposed hai — construction <b>start nahi</b> hua.
+  <br><b>Rate kab dikhega?</b> Pehle sirf fayda aur risk dekho. Kisi pocket par <b>“Rate dekho”</b> click karoge tab <b>DLC reference + market estimate</b> khulega.
+  <br><b>Map note:</b> Site Map par east side sirf ek <b>approximate beneficial zone</b> circle hai. Kisi plot ka exact point nahi hai.</div>
+  <div id="agraGrid" class="grid grid3"></div>
+  <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
+  <p class="muted">Colony approved hai ya unapproved — Vijaypura/Bassi side unapproved colonies par action reported hai, isliye approval papers pehle dekho · society patta hai ya JDA patta · farm land hai ya conversion/90-A hua hai · khasra jamabandi + Bhu Naksha match · Bassi lagbhag 32 km hai, daily travel apne kaam se match karo · supply patli hai, ek hi seller ke rate par bharosa mat karo · exact colony DLC e-Panjiyan par + checked date · Hi-Tech City/Northern Ring Road ke naam par premium mat do.</p></div>
 </div></section>
 
 <section id="compareSection" style="background:#fff"><div class="wrap">
@@ -416,6 +429,10 @@ function drawLayers(filter){
     zone4.bindPopup('<b>Sikar Road Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Metro Phase-2 approved hai, operational nahi. Northern Ring Road proposed hai.<br>Ye kisi ek plot ka exact point nahi hai.');
     zone4.on('click',()=>document.getElementById('pilotSikar').scrollIntoView({behavior:'smooth'}));
     zone4.addTo(map);layers.push(zone4);
+    const zone5=L.circle([26.88,75.98],{color:'#93370d',weight:3,dashArray:'8 8',fillColor:'#93370d',fillOpacity:.10,radius:6000});
+    zone5.bindPopup('<b>Agra Road Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Hi-Tech City sirf reported hai. Northern Ring Road proposed hai.<br>Ye kisi ek plot ka exact point nahi hai.');
+    zone5.on('click',()=>document.getElementById('pilotAgra').scrollIntoView({behavior:'smooth'}));
+    zone5.addTo(map);layers.push(zone5);
   }
   adminItems.forEach(a=>{
     if(filter!=='all'&&a.type!==filter)return;
@@ -495,7 +512,7 @@ function togglePocketRate(id,btn){
   const el=document.getElementById('pocket-rate-'+id);if(!el)return;
   const open=el.classList.toggle('open');
   if(btn)btn.textContent=open?'Rate band karo':'Rate dekho — DLC + estimate';
-  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets,...ajmerPockets,...sikarPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):id.startsWith('ajmer-')?ajmerRateHtml(x):id.startsWith('sikar-')?sikarRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
+  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets,...ajmerPockets,...sikarPockets,...agraPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):id.startsWith('ajmer-')?ajmerRateHtml(x):id.startsWith('sikar-')?sikarRateHtml(x):id.startsWith('agra-')?agraRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
 }
 function renderPilot(){
   const el=document.getElementById('pilotGrid');if(!el)return;
@@ -686,6 +703,68 @@ function sikarRateHtml(x){
 function renderSikar(){
   const el=document.getElementById('sikarGrid');if(!el)return;
   el.innerHTML=sikarPockets.map(x=>`<article class="card pilot-card">
+    <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
+    <h3 style="margin-top:10px">${esc(x.title)}</h3>
+    <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
+    <p><b>Aane wale time me kyun faydemand:</b> ${esc(x.why)}</p>
+    <div class="kv">
+      <div><span>Nearby project / demand</span><b>${esc(x.project)}</b></div>
+      <div><span>Project status</span><b>${esc(x.status)}</b></div>
+    </div>
+    <div class="pilot-check"><b>⚠️ Risk / dhyaan do:</b> ${esc(x.risk)}</div>
+    <p style="margin-top:12px"><button class="btn small" type="button" onclick="togglePocketRate('${x.id}',this)">Rate dekho — DLC + estimate</button></p>
+    <div class="pocket-rate" id="pocket-rate-${x.id}" aria-live="polite"></div>
+    </article>`).join('');
+}
+
+const agraPockets=[
+ {id:'agra-jamdoli',title:'Jamdoli / Khonagoriyan City-Side Pocket',score:84,best:'Dream house · Independent flats · Rental',
+  why:'Agra Road ka city-side hissa hai, isliye rehne ki demand aur daily connectivity comparatively pakki hai. Ye pocket sirf bade project ki khabar par depend nahi hai.',
+  project:'Southern Ring Road (open) + city-side demand',status:'Ring Road open hai; koi naya confirmed station/project fayda pakka nahi',
+  risk:'Colony approval, society patta vs JDA patta aur conversion pehle check karo. Highway ke paas hone ka matlab commercial approval nahi hota.',
+  dlcText:'Agra Road other-colony interior DLC reference approx ₹8,800/sq yd',dlcLow:8800,dlcHigh:8800,estLow:16000,estHigh:24000},
+ {id:'agra-bassi',title:'Bassi Town / JDA Ganga Vihar Side Pocket',score:78,best:'Dream house · Long-term investment',
+  why:'Bassi town ki apni demand hai aur JDA scheme side hone se planned layout wale pockets comparatively saaf ho sakte hain, agar papers sahi hon.',
+  project:'Bassi town demand + JDA scheme side',status:'Purani JDA scheme lottery band ho chuki hai — koi plot available bataya nahi gaya hai',
+  risk:'Bassi Jaipur se lagbhag 32 km hai. Unapproved colony, society patta aur farm conversion ka risk hai — approval papers bina advance mat do.',
+  dlcText:'Bassi DLC examples approx ₹2,900–7,100/sq yd (colony/village ke hisaab se)',dlcLow:2900,dlcHigh:7100,estLow:15000,estHigh:26000},
+ {id:'agra-kanota',title:'Kanota / Nayla Budget Pocket',score:76,best:'Dream house · Budget investment',
+  why:'City-side ke muqable entry comparatively kam ho sakti hai aur Agra Road connectivity ka fayda hai. Ghar banakar rehne walon ke liye faydemand ho sakta hai.',
+  project:'Agra Road east growth (gradual)',status:'Koi turant confirmed project fayda pakka nahi',
+  risk:'Sabse sasta rate aksar sabse zyada paper-check maangta hai. Khasra, conversion, colony approval, road/paani aur exact location pehle verify karo.',
+  dlcText:'Agra Road other-colony interior DLC reference approx ₹8,800/sq yd',dlcLow:8800,dlcHigh:8800,estLow:12000,estHigh:20000},
+ {id:'agra-padasoli',title:'Padasoli Hi-Tech Watchlist Pocket',score:62,best:'Long-term watchlist only',
+  why:'Agar Hi-Tech City notification ke saath final hoti hai to Padasoli/Bassi side ko fayda ho sakta hai. Aaj ke din ye sirf watchlist hai, confirmed fayda nahi.',
+  project:'Hi-Tech City, Padasoli/Bassi side (reported)',status:'Sirf reported 19 Dec 2026 — notification/JDA order nahi mila',
+  risk:'Reported project ke naam par premium bilkul mat do. Plot kisi future alignment/scheme ke andar ho sakta hai — khasra aur land use pehle confirm karo.',
+  dlcText:'Bassi DLC examples approx ₹2,900–7,100/sq yd (colony/village ke hisaab se)',dlcLow:2900,dlcHigh:7100,estLow:12000,estHigh:20000},
+ {id:'agra-vijaypura',title:'Interior / Vijaypura Risk Watchlist Pocket',score:55,best:'Sirf paper-strong long-term watchlist',
+  why:'Interior pockets me entry kam ho sakti hai, lekin fayda tabhi hai jab colony approval aur papers bilkul saaf hon. Warna ye sabse risky pocket hai.',
+  project:'Agra Road interior growth (gradual)',status:'Koi confirmed project fayda nahi; unapproved colonies par action reported hai',
+  risk:'Unapproved colony ka sabse bada risk yahi hai. Society patta, farm conversion aur registry chain verify kiye bina paisa mat lagao.',
+  dlcText:'Bassi DLC examples approx ₹2,900–7,100/sq yd (colony/village ke hisaab se)',dlcLow:2900,dlcHigh:7100,estLow:8000,estHigh:15000}
+];
+function agraRateHtml(x){
+  const premLow=Math.round((x.estLow/x.dlcHigh-1)*100),premHigh=Math.round((x.estHigh/x.dlcLow-1)*100);
+  const rows=[100,111,200].map(size=>{
+    const low=size*x.estLow,high=size*x.estHigh;
+    const totalLow=low+stampEstimate(low,'man'),totalHigh=high+stampEstimate(high,'man');
+    return `<div><span>${size} sq yd example total*</span><b>${lakh(totalLow)} – ${lakh(totalHigh)}</b></div>`;
+  }).join('');
+  return `<b>DLC reference:</b> ${x.dlcText}<br>
+  <span class="small muted">Agra Road other-colony interior DLC ₹10,500/sq m, in force 3 Aug 2026, approx ₹8,800/sq yd (Finobazaar summary, labelled reference). Bassi side examples: colonies residential interior ₹3,500–5,000/sq m aur NH villages ₹7,100–8,500/sq m, in force 5 Nov 2026 (approx ₹2,900–7,100/sq yd) — ye examples hain, exact colony DLC invent nahi kiya. Exact colony/village DLC registry se pehle e-Panjiyan par confirm karo.</span>
+  <div class="kv" style="margin-top:10px">
+    <div><span>Market estimate range</span><b>${inr(x.estLow)}–${inr(x.estHigh)}/sq yd</b></div>
+    <div><span>Premium over DLC reference (approx)</span><b>${premLow}%–${premHigh}%</b></div>
+    ${rows}
+  </div>
+  <p class="small"><b>Estimate samjho:</b> Dec 2026 asking signals — Agra Road middle lagbhag ₹22,562/sq yd (14 adverts, 23–24 Dec, range ₹4,500–34,685), Jamdoli middle ₹18,547, Kanota/Nayla middle ₹15,900 (17 adverts, mixed — sabse sasta sabse zyada paper-check maangta hai), Bassi private signals ₹15,000–26,126/sq yd. JDA Ganga Vihar reserve ₹14,000/sq m (approx ₹11,700/sq yd, 2025 lottery band) aur Govind/Patel Vihar ₹18,000/sq m (approx ₹15,050/sq yd, band) sirf benchmark hain. Ye asking signals hain, sale price nahi, aur koi plot bikau bataya nahi gaya hai.</p>
+  <p class="small"><b>Asli plot mile to verify karo:</b> colony approved/unapproved · society patta vs JDA patta · farm conversion/90-A · khasra jamabandi/Bhu Naksha match · Bassi distance aur daily travel · patli supply me ek seller ke rate par bharosa mat karo · exact DLC e-Panjiyan par · Hi-Tech City/Northern Ring Road premium mat do.</p>
+  <p class="small muted">*Example total me stamp/registry estimate (man/joint buyer approx) shamil hai. Exact charges e-Panjiyan par confirm karo.</p>`;
+}
+function renderAgra(){
+  const el=document.getElementById('agraGrid');if(!el)return;
+  el.innerHTML=agraPockets.map(x=>`<article class="card pilot-card">
     <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
     <h3 style="margin-top:10px">${esc(x.title)}</h3>
     <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
@@ -951,6 +1030,17 @@ function chatCompute(raw,state){
   if(/dlc|डीएलसी|stamp duty|registry charge/.test(t)){
     return reply('<b>DLC rate</b> sarkar ka minimum rate hai, jis par stamp duty lagti hai. Ye seller ki market price nahi hai — market price aam taur par zyada hoti hai. Isliye hum suggestion me <b>market asking price + DLC premium + stamp estimate</b> teeno dekhte hain, sirf DLC nahi. Exact colony ka DLC e-Panjiyan par confirm karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'calculator\')">Rate Board / calculator</button><button type="button" onclick="chatGo(\'khasra\')">DLC reference table</button></div>');
   }
+
+  if(/agra road|bassi|kanota|jamdoli|khonagoriyan|nayla|padasoli|vijaypura|आगरा|बस्सी|कानोता|जमडोली/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|paas|कितने|रेट/.test(t)&&!chatParseBudget(text)){
+    const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
+    const pockets=agraPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
+      <b>Best for:</b> ${esc(x.best)}<br><b>Kyun faydemand:</b> ${esc(x.why)}<br>
+      <b>Nearby:</b> ${esc(x.project)} · <b>Status:</b> ${esc(x.status)}<br><b>Risk:</b> ${esc(x.risk)}
+      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}','pilotAgra')">Rate dekho — DLC + estimate</button></div></div>`).join('');
+    return reply(`<b>Agra Road side me plot chahiye</b> to pehle ye <b>faydemand pockets</b> dekho. <b>Ye bikau plot ki list nahi hai</b> — koi specific plot available nahi bataya gaya hai, kyunki humein khud confirm nahi hai.<br>
+    <b>Dhyaan do:</b> Hi-Tech City Padasoli/Bassi sirf <b>reported</b> hai, notification nahi mila — premium mat do. Northern Ring Road <b>proposed</b> hai, construction start nahi. Unapproved colony ka risk is side zyada hai, papers pehle check karo.${wantsRate?'<br>Rate har pocket ke <b>“Rate dekho”</b> button par milega — DLC reference + market estimate ke saath.':''}${pockets}
+    <div class="chat-actions"><button type="button" onclick="chatGo('pilotAgra')">Agra Faydemand Board kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
+  }
   if(/sikar road|vidhyadhar|vidyadhar|harmada|chomu|todi mod|\bvki\b|सीकर|विद्याधर|हरमाड़ा|चोमू/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|paas|कितने|रेट/.test(t)&&!chatParseBudget(text)){
     const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
     const pockets=sikarPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
@@ -1070,7 +1160,7 @@ function chatCalcPlot(id){
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleChat(false);});
 
-initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAjmer();renderSikar();renderAdmin();runCalculator();
+initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAjmer();renderSikar();renderAgra();renderAdmin();runCalculator();
 </script>
 </body>
 </html>
