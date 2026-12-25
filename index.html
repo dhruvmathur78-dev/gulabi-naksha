@@ -78,10 +78,10 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 <body>
 <header><div class="nav">
   <div class="logo"><span class="logo-mark">⌖</span><span>Gulabi Naksha</span></div>
-  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
+  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#pilotAjmer">Ajmer Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
   <button class="btn small light" id="langBtn" onclick="toggleLang()">हिन्दी</button>
 </div></header>
-<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
+<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura + Ajmer Road Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
 
 <div class="hero"><div class="wrap">
   <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
@@ -190,6 +190,18 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
   <div id="tonkGrid" class="grid grid3"></div>
   <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
   <p class="muted">Khasra number jamabandi + Bhu Naksha se match · plot stayed land-pooling scheme ke andar hai ya nahi — <b>JDA se likhit me confirm</b> · 90-A / conversion status · JDA approved layout hai ya farm land · RERA registration (agar project hai) · patta/registry chain · ring-road/control-line alignment · exact colony/village DLC e-Panjiyan par + checked date · Jaipur Junction se lagbhag 30 km distance apne daily travel se match karo.</p></div>
+</div></section>
+
+<section id="pilotAjmer"><div class="wrap">
+  <div class="section-head"><h2>Ajmer Road Faydemand Plot Board</h2>
+  <p class="muted">Ajmer Road side me aane wale time me <b>faydemand ho sakne wale plot pockets</b> — settled city-side demand, Mahindra SEZ jobs, ring road status aur risk ke hisaab se.</p></div>
+  <div class="pilot-note"><b>⚠️ Ye bikau plot ki list nahi hai — faydemand area/pocket guide hai.</b> Yahan koi specific plot bikau ya available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to khasra, conversion, approval aur rate papers/seller se verify karo.
+  <br><b>Project sach:</b> Mahindra World City SEZ existing jobs anchor hai. Southern Ring Road open hai. Northern Ring Road (Chhitroli–Bassi side) abhi <b>proposed</b> hai — survey/acquisition stage, final DPR/cabinet approval sought (Dec 2026), construction <b>start nahi</b> hua. Medicity Ajmer highway side sirf <b>reported</b> hai (19 Dec 2026), notification/JDA order nahi mila — watchlist only.
+  <br><b>Rate kab dikhega?</b> Pehle sirf fayda aur risk dekho. Kisi pocket par <b>“Rate dekho”</b> click karoge tab <b>DLC reference + market estimate</b> khulega.
+  <br><b>Map note:</b> Site Map par sirf ek <b>approximate beneficial zone</b> circle hai. Kisi plot ka exact point nahi hai.</div>
+  <div id="ajmerGrid" class="grid grid3"></div>
+  <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
+  <p class="muted">Khasra jamabandi + Bhu Naksha match · plot Northern Ring Road acquisition alignment ke andar hai ya nahi · farm land hai ya 90-A/conversion hua hai · JDA approved layout / RERA registration · Mahindra SEZ se exact distance khud map par dekho, seller ke claim par mat jao · highway commercial use ka approval alag se confirm karo · exact colony DLC e-Panjiyan par + checked date · list price par negotiation hota hai, final rate seller se usi din confirm karo.</p></div>
 </div></section>
 
 <section id="compareSection" style="background:#fff"><div class="wrap">
@@ -382,6 +394,10 @@ function drawLayers(filter){
     zone2.bindPopup('<b>Tonk Road / Shivdaspura Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Land pooling: High Court stay reported Apr 2026, outcome confirm karo.<br>Ye kisi ek plot ka exact point nahi hai.');
     zone2.on('click',()=>document.getElementById('pilotTonk').scrollIntoView({behavior:'smooth'}));
     zone2.addTo(map);layers.push(zone2);
+    const zone3=L.circle([26.885,75.65],{color:'#1f6f4a',weight:3,dashArray:'8 8',fillColor:'#1f6f4a',fillOpacity:.12,radius:3500});
+    zone3.bindPopup('<b>Ajmer Road Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Northern Ring Road proposed hai, construction start nahi. Medicity sirf reported hai.<br>Ye kisi ek plot ka exact point nahi hai.');
+    zone3.on('click',()=>document.getElementById('pilotAjmer').scrollIntoView({behavior:'smooth'}));
+    zone3.addTo(map);layers.push(zone3);
   }
   adminItems.forEach(a=>{
     if(filter!=='all'&&a.type!==filter)return;
@@ -461,7 +477,7 @@ function togglePocketRate(id,btn){
   const el=document.getElementById('pocket-rate-'+id);if(!el)return;
   const open=el.classList.toggle('open');
   if(btn)btn.textContent=open?'Rate band karo':'Rate dekho — DLC + estimate';
-  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
+  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets,...ajmerPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):id.startsWith('ajmer-')?ajmerRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
 }
 function renderPilot(){
   const el=document.getElementById('pilotGrid');if(!el)return;
@@ -528,6 +544,68 @@ function tonkRateHtml(x){
 function renderTonk(){
   const el=document.getElementById('tonkGrid');if(!el)return;
   el.innerHTML=tonkPockets.map(x=>`<article class="card pilot-card">
+    <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
+    <h3 style="margin-top:10px">${esc(x.title)}</h3>
+    <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
+    <p><b>Aane wale time me kyun faydemand:</b> ${esc(x.why)}</p>
+    <div class="kv">
+      <div><span>Nearby project / demand</span><b>${esc(x.project)}</b></div>
+      <div><span>Project status</span><b>${esc(x.status)}</b></div>
+    </div>
+    <div class="pilot-check"><b>⚠️ Risk / dhyaan do:</b> ${esc(x.risk)}</div>
+    <p style="margin-top:12px"><button class="btn small" type="button" onclick="togglePocketRate('${x.id}',this)">Rate dekho — DLC + estimate</button></p>
+    <div class="pocket-rate" id="pocket-rate-${x.id}" aria-live="polite"></div>
+    </article>`).join('');
+}
+
+const ajmerPockets=[
+ {id:'ajmer-bhankrota',title:'Bhankrota City-Side Pocket',score:84,best:'Dream house · Independent flats · Rental',
+  why:'Jaipur se lagbhag 14 km, settled city-side area hai. Roz ki demand, road aur services comparatively ready hain, isliye ghar/flats ke liye ye pocket faydemand reh sakta hai — sirf project news par depend nahi hai.',
+  project:'Settled city-side demand + Southern Ring Road access',status:'Southern Ring Road open (Ajmer–Tonk–Agra side)',
+  risk:'City-side premium pehle se high ho sakta hai. Colony approval, road width aur exact location papers/layout se confirm karo.',
+  dlcText:'District-median reference approx ₹10,000/sq yd (main road); city-side colony example Indraprasth interior ₹16,723 / main road ₹20,067+ per sq yd',dlcLow:10000,dlcHigh:20067,estLow:34000,estHigh:48000},
+ {id:'ajmer-mahapura',title:'Mahapura Township Side Pocket',score:82,best:'Dream house · Investment · Independent flats',
+  why:'Mahapura side planned township demand aur Ajmer Road connectivity ka fayda hai. Mahindra SEZ jobs side se bhi link banta hai, isliye home + rental dono demand ho sakti hai.',
+  project:'Township demand + Mahindra World City SEZ jobs side',status:'SEZ existing jobs anchor; township approval har project ka alag verify karo',
+  risk:'Premium township benchmark ko har plot ka rate mat samjho. JDA layout/RERA, maintenance aur patta chain check karo.',
+  dlcText:'District-median reference approx ₹7,500 interior / ₹10,000 main road per sq yd',dlcLow:7500,dlcHigh:10000,estLow:34000,estHigh:52000},
+ {id:'ajmer-mahindra',title:'Mahindra SEZ / Kalwara Jobs Side Pocket',score:80,best:'Airbnb/rental · Independent flats · Investment',
+  why:'Mahindra World City SEZ existing jobs anchor hai — wahan kaam karne walon ki rental/home demand is side ko faydemand bana sakti hai. Ye proposed project nahi, chalti hui demand hai.',
+  project:'Mahindra World City SEZ (existing)',status:'Existing jobs anchor; exact plot distance khud verify karo',
+  risk:'Seller SEZ distance kam bata sakta hai — map par khud dekho. Kalwara side rates me bahut farak hai, matlab papers/approval mixed hain; 90-A aur layout pehle check karo.',
+  dlcText:'District-median reference approx ₹7,500 interior / ₹10,000 main road per sq yd',dlcLow:7500,dlcHigh:10000,estLow:18000,estHigh:32000},
+ {id:'ajmer-bagru',title:'Bagru / Chhitroli Ring Road Watchlist Pocket',score:62,best:'Long-term watchlist only',
+  why:'Agar Northern Ring Road final approve hokar banti hai aur Medicity sach me aati hai, to Bagru/Chhitroli side ko fayda ho sakta hai. Aaj ke din ye sirf watchlist hai, confirmed fayda nahi.',
+  project:'Northern Ring Road (Chhitroli–Bassi) + Medicity (reported)',status:'Ring Road proposed — final DPR/cabinet approval sought Dec 2026, construction start nahi; Medicity sirf reported 19 Dec 2026, notification nahi mila',
+  risk:'Sabse zyada risk yahi hai: plot ring road acquisition alignment ke andar ho sakta hai. Confirmed-project wala premium bilkul mat do; alignment aur papers pehle confirm karo.',
+  dlcText:'District-median reference approx ₹7,500 interior / ₹10,000 main road per sq yd',dlcLow:7500,dlcHigh:10000,estLow:15000,estHigh:26000},
+ {id:'ajmer-interior',title:'Interior Budget Pocket (Kalwara / Bagru Interior)',score:66,best:'Dream house · Long-term investment',
+  why:'Main road se andar ordinary pockets me entry comparatively kam ho sakti hai. Ghar banakar rehne walon aur lambe time walon ke liye faydemand ho sakta hai, agar papers sahi hon.',
+  project:'Ajmer Road west growth (gradual) + SEZ side demand',status:'Koi turant confirmed project fayda pakka nahi',
+  risk:'Farm vs converted (90-A) sabse bada check hai. Road, paani, sewer, daily travel aur patta chain khud verify karo. Sirf sasta dekh kar mat lo.',
+  dlcText:'District-median reference approx ₹7,500/sq yd (interior)',dlcLow:7500,dlcHigh:10000,estLow:10000,estHigh:18000}
+];
+function ajmerRateHtml(x){
+  const premLow=Math.round((x.estLow/x.dlcHigh-1)*100),premHigh=Math.round((x.estHigh/x.dlcLow-1)*100);
+  const rows=[100,111,200].map(size=>{
+    const low=size*x.estLow,high=size*x.estHigh;
+    const totalLow=low+stampEstimate(low,'man'),totalHigh=high+stampEstimate(high,'man');
+    return `<div><span>${size} sq yd example total*</span><b>${lakh(totalLow)} – ${lakh(totalHigh)}</b></div>`;
+  }).join('');
+  return `<b>DLC reference:</b> ${x.dlcText}<br>
+  <span class="small muted">Exact Ajmer Road colony DLC humne invent nahi kiya hai. Upar wala <b>Jaipur district-median residential reference</b> hai (main road ₹12,000/sq m, interior ₹9,000/sq m ≈ ₹10,000/₹7,500 per sq yd; 2026-27 lists read 23 Dec 2026). City-side colony example: Indraprasth interior ₹16,723, main road ₹20,067+ per sq yd. Exact colony DLC registry se pehle e-Panjiyan par confirm karo.</span>
+  <div class="kv" style="margin-top:10px">
+    <div><span>Market estimate range</span><b>${inr(x.estLow)}–${inr(x.estHigh)}/sq yd</b></div>
+    <div><span>Premium over DLC reference (approx)</span><b>${premLow}%–${premHigh}%</b></div>
+    ${rows}
+  </div>
+  <p class="small"><b>Estimate samjho:</b> Dec 2026 advert asking signals — Ajmer Road middle lagbhag ₹30,000/sq yd (93 adverts, 23–24 Dec), Bhankrota middle lagbhag ₹41,018, Mahapura middle ₹44,000, Kalwara (Mahindra side) middle ₹23,071, Bagru middle ₹20,225/sq yd. Premium township benchmark Galaxy Enclave SEZ ₹51,900 aur Vatika Infotech City ₹55,000–68,000/sq yd sirf benchmark hain. Ye asking signals hain, sale price nahi; list price par negotiation hota hai, aur koi plot bikau bataya nahi gaya hai.</p>
+  <p class="small"><b>Asli plot mile to verify karo:</b> khasra jamabandi/Bhu Naksha match · ring road acquisition alignment check · farm vs 90-A conversion · JDA layout/RERA · SEZ exact distance · highway commercial approval · exact DLC e-Panjiyan par.</p>
+  <p class="small muted">*Example total me stamp/registry estimate (man/joint buyer approx) shamil hai. Exact charges e-Panjiyan par confirm karo.</p>`;
+}
+function renderAjmer(){
+  const el=document.getElementById('ajmerGrid');if(!el)return;
+  el.innerHTML=ajmerPockets.map(x=>`<article class="card pilot-card">
     <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
     <h3 style="margin-top:10px">${esc(x.title)}</h3>
     <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
@@ -793,6 +871,16 @@ function chatCompute(raw,state){
   if(/dlc|डीएलसी|stamp duty|registry charge/.test(t)){
     return reply('<b>DLC rate</b> sarkar ka minimum rate hai, jis par stamp duty lagti hai. Ye seller ki market price nahi hai — market price aam taur par zyada hoti hai. Isliye hum suggestion me <b>market asking price + DLC premium + stamp estimate</b> teeno dekhte hain, sirf DLC nahi. Exact colony ka DLC e-Panjiyan par confirm karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'calculator\')">Rate Board / calculator</button><button type="button" onclick="chatGo(\'khasra\')">DLC reference table</button></div>');
   }
+  if(/ajmer road|bhankrota|mahapura|mahindra|kalwara|bagru|chhitroli|अजमेर|भांकरोटा|महिंद्रा|बगरू/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|paas|कितने|रेट/.test(t)&&!chatParseBudget(text)){
+    const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
+    const pockets=ajmerPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
+      <b>Best for:</b> ${esc(x.best)}<br><b>Kyun faydemand:</b> ${esc(x.why)}<br>
+      <b>Nearby:</b> ${esc(x.project)} · <b>Status:</b> ${esc(x.status)}<br><b>Risk:</b> ${esc(x.risk)}
+      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}','pilotAjmer')">Rate dekho — DLC + estimate</button></div></div>`).join('');
+    return reply(`<b>Ajmer Road me plot chahiye</b> to pehle ye <b>faydemand pockets</b> dekho. <b>Ye bikau plot ki list nahi hai</b> — koi specific plot available nahi bataya gaya hai, kyunki humein khud confirm nahi hai.<br>
+    <b>Dhyaan do:</b> Mahindra SEZ existing jobs anchor hai, lekin Northern Ring Road abhi <b>proposed</b> hai (construction start nahi) aur Medicity sirf <b>reported</b> hai — un par confirmed-project wala premium mat do.${wantsRate?'<br>Rate har pocket ke <b>“Rate dekho”</b> button par milega — DLC reference + market estimate ke saath.':''}${pockets}
+    <div class="chat-actions"><button type="button" onclick="chatGo('pilotAjmer')">Ajmer Faydemand Board kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
+  }
   if(/tonk road|shivdaspura|chandlai|barkheda|टोंक|शिवदासपुरा/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|कितने|रेट/.test(t)&&!chatParseBudget(text)){
     const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
     const pockets=tonkPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
@@ -892,7 +980,7 @@ function chatCalcPlot(id){
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleChat(false);});
 
-initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAdmin();runCalculator();
+initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAjmer();renderAdmin();runCalculator();
 </script>
 </body>
 </html>
