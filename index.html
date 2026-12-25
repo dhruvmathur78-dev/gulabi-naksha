@@ -78,10 +78,10 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 <body>
 <header><div class="nav">
   <div class="logo"><span class="logo-mark">⌖</span><span>Gulabi Naksha</span></div>
-  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#pilotAjmer">Ajmer Board</a><a href="#pilotSikar">Sikar Board</a><a href="#pilotAgra">Agra Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
+  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#pilotAjmer">Ajmer Board</a><a href="#pilotSikar">Sikar Board</a><a href="#pilotAgra">Agra Board</a><a href="#pilotDelhi">Delhi Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
   <button class="btn small light" id="langBtn" onclick="toggleLang()">हिन्दी</button>
 </div></header>
-<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura + Ajmer Road + Sikar Road + Agra Road Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
+<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura + Ajmer Road + Sikar Road + Agra Road + Delhi Road Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
 
 <div class="hero"><div class="wrap">
   <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
@@ -229,6 +229,19 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
   <div id="agraGrid" class="grid grid3"></div>
   <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
   <p class="muted">Colony approved hai ya unapproved — Vijaypura/Bassi side unapproved colonies par action reported hai, isliye approval papers pehle dekho · society patta hai ya JDA patta · farm land hai ya conversion/90-A hua hai · khasra jamabandi + Bhu Naksha match · Bassi lagbhag 32 km hai, daily travel apne kaam se match karo · supply patli hai, ek hi seller ke rate par bharosa mat karo · exact colony DLC e-Panjiyan par + checked date · Hi-Tech City/Northern Ring Road ke naam par premium mat do.</p></div>
+</div></section>
+
+<section id="pilotDelhi"><div class="wrap">
+  <div class="section-head"><h2>Delhi Road Faydemand Plot Board</h2>
+  <p class="muted">Delhi Road / north-east Jaipur side me aane wale time me <b>faydemand ho sakne wale plot pockets</b> — Kukas RIICO/institutional demand, Amer side township, budget pockets aur risk ke hisaab se.</p></div>
+  <div class="pilot-note"><b>⚠️ Ye bikau plot ki list nahi hai — faydemand area/pocket guide hai.</b> Yahan koi specific plot bikau ya available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to khasra, conversion, approval aur rate papers/seller se verify karo.
+  <br><b>Ring Road sach:</b> Northern Ring Road Delhi Road ko cross karke jaane ka <b>proposed</b> plan hai — survey/acquisition stage hai, final DPR/cabinet approval Dec 2026 me sought tha, construction <b>start nahi</b> hua. Sep 2028 sirf target hai, pakki date nahi.
+  <br><b>Green Zone sach:</b> Delhi Road side green zone sirf <b>reported</b> hai (19 Dec 2026) — notification confirm nahi, is par premium mat do aur land-use change ki ummeed par plot mat lo.
+  <br><b>Rate kab dikhega?</b> Pehle sirf fayda aur risk dekho. Kisi pocket par <b>“Rate dekho”</b> click karoge tab <b>DLC reference + market estimate</b> khulega.
+  <br><b>Map note:</b> Site Map par north-east side sirf ek <b>approximate beneficial zone</b> circle hai. Kisi plot ka exact point nahi hai.</div>
+  <div id="delhiGrid" class="grid grid3"></div>
+  <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
+  <p class="muted">Township ka RERA number naam se match hota hai ya nahi — kuch township names ka RERA number match nahi mila, khud RERA portal par check karo · Amer side heritage/zone rules me construction/land-use allowed hai ya nahi · farm land hai ya conversion/90-A hua hai · RIICO plot hai to lease/reserved auction ke rules alag hote hain, freehold samajh kar mat lo · highway access/service road legal hai ya sirf seller ka claim hai · Jaipur se distance aur daily travel · exact colony DLC e-Panjiyan par + checked date · Northern Ring Road/green zone ke naam par premium mat do.</p></div>
 </div></section>
 
 <section id="compareSection" style="background:#fff"><div class="wrap">
@@ -433,6 +446,10 @@ function drawLayers(filter){
     zone5.bindPopup('<b>Agra Road Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Hi-Tech City sirf reported hai. Northern Ring Road proposed hai.<br>Ye kisi ek plot ka exact point nahi hai.');
     zone5.on('click',()=>document.getElementById('pilotAgra').scrollIntoView({behavior:'smooth'}));
     zone5.addTo(map);layers.push(zone5);
+    const zone6=L.circle([27.02,75.88],{color:'#6941c6',weight:3,dashArray:'8 8',fillColor:'#6941c6',fillOpacity:.10,radius:5000});
+    zone6.bindPopup('<b>Delhi Road Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Northern Ring Road proposed hai, construction start nahi. Green zone sirf reported hai.<br>Ye kisi ek plot ka exact point nahi hai.');
+    zone6.on('click',()=>document.getElementById('pilotDelhi').scrollIntoView({behavior:'smooth'}));
+    zone6.addTo(map);layers.push(zone6);
   }
   adminItems.forEach(a=>{
     if(filter!=='all'&&a.type!==filter)return;
@@ -512,7 +529,7 @@ function togglePocketRate(id,btn){
   const el=document.getElementById('pocket-rate-'+id);if(!el)return;
   const open=el.classList.toggle('open');
   if(btn)btn.textContent=open?'Rate band karo':'Rate dekho — DLC + estimate';
-  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets,...ajmerPockets,...sikarPockets,...agraPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):id.startsWith('ajmer-')?ajmerRateHtml(x):id.startsWith('sikar-')?sikarRateHtml(x):id.startsWith('agra-')?agraRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
+  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets,...ajmerPockets,...sikarPockets,...agraPockets,...delhiPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):id.startsWith('ajmer-')?ajmerRateHtml(x):id.startsWith('sikar-')?sikarRateHtml(x):id.startsWith('agra-')?agraRateHtml(x):id.startsWith('delhi-')?delhiRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
 }
 function renderPilot(){
   const el=document.getElementById('pilotGrid');if(!el)return;
@@ -779,6 +796,69 @@ function renderAgra(){
     </article>`).join('');
 }
 
+const delhiPockets=[
+ {id:'delhi-kukas',title:'Kukas RIICO / Institutional Side Pocket',score:84,best:'Independent flats · Rental · Investment',
+  why:'Kukas RIICO industrial area aur institutional demand ki wajah se rental aur flats ki demand bani rehti hai. Ye pocket sirf bade project ki khabar par depend nahi hai, roz ki jobs/education demand par hai.',
+  project:'Kukas RIICO industrial + institutional demand (existing)',status:'Demand existing; Northern Ring Road proposed hai, bana hua nahi',
+  risk:'RIICO plot lease/reserved auction rules wala ho sakta hai — freehold residential plot samajh kar mat lo. Industrial pollution/noise, land use aur highway access/service road pehle check karo.',
+  dlcText:'Kukas residential DLC reference approx ₹6,900–9,700/sq yd (interior se 100 ft+ road tak)',dlcLow:6900,dlcHigh:9700,estLow:22000,estHigh:33000},
+ {id:'delhi-amer',title:'Amer / Universal City Type Township Pocket',score:82,best:'Dream house · Investment',
+  why:'Amer side planned township pockets me layout aur amenities comparatively saaf ho sakte hain, aur Delhi Road connectivity ka fayda hai — agar approval aur RERA sahi ho.',
+  project:'Planned township demand + Delhi Road corridor',status:'Har township ka approval/RERA alag verify karo; ring road proposed hai',
+  risk:'Kuch township names ka RERA number match nahi mila — naam par bharosa mat karo, RERA portal par number khud check karo. Amer heritage/zone rules me construction allowed hai ya nahi, ye bhi confirm karo.',
+  dlcText:'Kukas side DLC reference approx ₹6,900–9,700/sq yd (colony ke hisaab se badalta hai)',dlcLow:6900,dlcHigh:9700,estLow:28000,estHigh:38000},
+ {id:'delhi-achrol',title:'Achrol / Chandwaji Budget Pocket',score:74,best:'Dream house · Budget investment',
+  why:'City-side ke muqable entry comparatively kam ho sakti hai aur Delhi Road par aage badhne ka fayda hai. Ghar banakar rehne walon ke liye faydemand ho sakta hai.',
+  project:'Delhi Road north growth (gradual)',status:'Koi turant confirmed project fayda pakka nahi; ring road proposed hai',
+  risk:'Jaipur se distance zyada hai, daily travel pehle match karo. Khasra, conversion, colony approval aur road/paani khud jaakar verify karo — sabse sasta rate sabse zyada paper-check maangta hai.',
+  dlcText:'Kukas side DLC reference approx ₹6,900–9,700/sq yd (exact colony alag ho sakti hai)',dlcLow:6900,dlcHigh:9700,estLow:14000,estHigh:24000},
+ {id:'delhi-farmhouse',title:'Farmhouse / Resort Watchlist Pocket',score:62,best:'Long-term farmhouse/resort watchlist only',
+  why:'Delhi Road side farmhouse/resort demand hai, lekin fayda tabhi hai jab land use, conversion aur access bilkul saaf hon. Aaj ke din ye watchlist hai, confirmed fayda nahi.',
+  project:'Farmhouse/resort demand + green zone report (watchlist)',status:'Green zone sirf reported 19 Dec 2026 — notification confirm nahi',
+  risk:'Farm land ko residential samajh kar mat lo — conversion/90-A, land use aur green-zone restriction pehle confirm karo. Resort/commercial use ki permission alag hoti hai, seller ke claim par mat jao.',
+  dlcText:'Kukas side residential DLC reference approx ₹6,900–9,700/sq yd (farm land DLC alag hota hai)',dlcLow:6900,dlcHigh:9700,estLow:6000,estHigh:14000},
+ {id:'delhi-interior',title:'Interior / Ring Road Risk Watchlist Pocket',score:58,best:'Sirf paper-strong long-term watchlist',
+  why:'Interior pockets me entry kam ho sakti hai, aur agar Northern Ring Road final approve hokar banti hai to fayda ho sakta hai. Lekin aaj ye sirf watchlist hai, confirmed fayda nahi.',
+  project:'Northern Ring Road — Delhi Road crossing (proposed)',status:'Proposed — survey/acquisition stage, final DPR/cabinet sought Dec 2026, construction start nahi, Sep 2028 sirf target',
+  risk:'Plot ring-road alignment/acquisition ke andar ho sakta hai — alignment confirm kiye bina advance mat do aur proposed road ke naam par premium bilkul mat do. Interior road/paani bhi khud dekho.',
+  dlcText:'Kukas side DLC reference approx ₹6,900–9,700/sq yd (exact colony alag ho sakti hai)',dlcLow:6900,dlcHigh:9700,estLow:8000,estHigh:16000}
+];
+function delhiRateHtml(x){
+  const premLow=Math.round((x.estLow/x.dlcHigh-1)*100),premHigh=Math.round((x.estHigh/x.dlcLow-1)*100);
+  const rows=[100,111,200].map(size=>{
+    const low=size*x.estLow,high=size*x.estHigh;
+    const totalLow=low+stampEstimate(low,'man'),totalHigh=high+stampEstimate(high,'man');
+    return `<div><span>${size} sq yd example total*</span><b>${lakh(totalLow)} – ${lakh(totalHigh)}</b></div>`;
+  }).join('');
+  return `<b>DLC reference:</b> ${x.dlcText}<br>
+  <span class="small muted">Kukas residential DLC interior ₹8,200/sq m se 100 ft+ road ₹11,640/sq m, effective 3 Aug 2026, approx ₹6,900–9,700/sq yd (labelled summary reference). Colony ke hisaab se DLC badalta hai — exact colony DLC invent nahi kiya, registry se pehle e-Panjiyan par confirm karo. RIICO Kukas industrial DLC ₹8,100–9,720/sq m, in force 5 Nov 2026 — ye industrial hai, residential plot ka DLC nahi hai.</span>
+  <div class="kv" style="margin-top:10px">
+    <div><span>Market estimate range</span><b>${inr(x.estLow)}–${inr(x.estHigh)}/sq yd</b></div>
+    <div><span>Premium over DLC reference (approx)</span><b>${premLow}%–${premHigh}%</b></div>
+    ${rows}
+  </div>
+  <p class="small"><b>Estimate samjho:</b> Dec 2026 asking signals — Delhi Road house plots middle lagbhag ₹29,000/sq yd (24 adverts, 23–24 Dec, range ₹5,500–37,598), township examples ₹28,892–37,500/sq yd, Kukas bade plots ₹13,500–17,273/sq yd, commercial middle lagbhag ₹40,000/sq yd, farm land middle lagbhag ₹90 lakh/bigha (bahut wide range — farm aur house-plot rate ek mat samjho). Ye asking signals hain, sale price nahi, aur koi plot bikau bataya nahi gaya hai.</p>
+  <p class="small"><b>Asli plot mile to verify karo:</b> township RERA number naam se match · Amer heritage/zone rules · farm conversion/90-A · RIICO lease/reserved auction rules · highway access/service road legal hai ya nahi · distance/daily travel · exact DLC e-Panjiyan par · Northern Ring Road/green zone premium mat do.</p>
+  <p class="small muted">*Example total me stamp/registry estimate (man/joint buyer approx) shamil hai. Exact charges e-Panjiyan par confirm karo.</p>`;
+}
+function renderDelhi(){
+  const el=document.getElementById('delhiGrid');if(!el)return;
+  el.innerHTML=delhiPockets.map(x=>`<article class="card pilot-card">
+    <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
+    <h3 style="margin-top:10px">${esc(x.title)}</h3>
+    <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
+    <p><b>Aane wale time me kyun faydemand:</b> ${esc(x.why)}</p>
+    <div class="kv">
+      <div><span>Nearby project / demand</span><b>${esc(x.project)}</b></div>
+      <div><span>Project status</span><b>${esc(x.status)}</b></div>
+    </div>
+    <div class="pilot-check"><b>⚠️ Risk / dhyaan do:</b> ${esc(x.risk)}</div>
+    <p style="margin-top:12px"><button class="btn small" type="button" onclick="togglePocketRate('${x.id}',this)">Rate dekho — DLC + estimate</button></p>
+    <div class="pocket-rate" id="pocket-rate-${x.id}" aria-live="polite"></div>
+    </article>`).join('');
+}
+
+
 function focusProject(id){
   const p=projects.find(x=>x.id===id);if(!p||!map)return;
   document.getElementById('mapSection').scrollIntoView({behavior:'smooth'});
@@ -1031,6 +1111,16 @@ function chatCompute(raw,state){
     return reply('<b>DLC rate</b> sarkar ka minimum rate hai, jis par stamp duty lagti hai. Ye seller ki market price nahi hai — market price aam taur par zyada hoti hai. Isliye hum suggestion me <b>market asking price + DLC premium + stamp estimate</b> teeno dekhte hain, sirf DLC nahi. Exact colony ka DLC e-Panjiyan par confirm karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'calculator\')">Rate Board / calculator</button><button type="button" onclick="chatGo(\'khasra\')">DLC reference table</button></div>');
   }
 
+  if(/delhi road|kukas|\bamer\b|achrol|chandwaji|universal city|दिल्ली|कूकस|आमेर|अचरोल|चंदवाजी/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|paas|कितने|रेट/.test(t)&&!chatParseBudget(text)){
+    const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
+    const pockets=delhiPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
+      <b>Best for:</b> ${esc(x.best)}<br><b>Kyun faydemand:</b> ${esc(x.why)}<br>
+      <b>Nearby:</b> ${esc(x.project)} · <b>Status:</b> ${esc(x.status)}<br><b>Risk:</b> ${esc(x.risk)}
+      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}','pilotDelhi')">Rate dekho — DLC + estimate</button></div></div>`).join('');
+    return reply(`<b>Delhi Road side me plot chahiye</b> to pehle ye <b>faydemand pockets</b> dekho. <b>Ye bikau plot ki list nahi hai</b> — koi specific plot available nahi bataya gaya hai, kyunki humein khud confirm nahi hai.<br>
+    <b>Dhyaan do:</b> Northern Ring Road Delhi Road crossing abhi <b>proposed</b> hai (survey/acquisition stage, construction start nahi, Sep 2028 sirf target) aur green zone sirf <b>reported</b> hai — un par premium mat do. Township ka RERA number aur Amer heritage/zone rules pehle check karo.${wantsRate?'<br>Rate har pocket ke <b>“Rate dekho”</b> button par milega — DLC reference + market estimate ke saath.':''}${pockets}
+    <div class="chat-actions"><button type="button" onclick="chatGo('pilotDelhi')">Delhi Faydemand Board kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
+  }
   if(/agra road|bassi|kanota|jamdoli|khonagoriyan|nayla|padasoli|vijaypura|आगरा|बस्सी|कानोता|जमडोली/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|paas|कितने|रेट/.test(t)&&!chatParseBudget(text)){
     const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
     const pockets=agraPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
@@ -1160,7 +1250,7 @@ function chatCalcPlot(id){
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleChat(false);});
 
-initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAjmer();renderSikar();renderAgra();renderAdmin();runCalculator();
+initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAjmer();renderSikar();renderAgra();renderDelhi();renderAdmin();runCalculator();
 </script>
 </body>
 </html>
