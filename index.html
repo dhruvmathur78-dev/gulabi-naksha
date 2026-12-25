@@ -78,10 +78,10 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 <body>
 <header><div class="nav">
   <div class="logo"><span class="logo-mark">⌖</span><span>Gulabi Naksha</span></div>
-  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#pilotAjmer">Ajmer Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
+  <nav class="navlinks"><a href="#mapSection">Site Map</a><a href="#khasra">Khasra Check</a><a href="#plots">Plot Board</a><a href="#pilotJagatpura">Jagatpura Board</a><a href="#pilotTonk">Tonk Board</a><a href="#pilotAjmer">Ajmer Board</a><a href="#pilotSikar">Sikar Board</a><a href="#finder">Budget Se Plot</a><a href="#calculator">Rate Board</a><a href="#sell">Bechna Hai</a><a href="#learn">Pehle Samjho</a><a href="#sources">Sarkari Source</a></nav>
   <button class="btn small light" id="langBtn" onclick="toggleLang()">हिन्दी</button>
 </div></header>
-<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura + Ajmer Road Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
+<div class="demo-banner"><b>Live version:</b> Real Jaipur map, real upcoming-project status with source/date, real DLC reference rates and official khasra-check links are live. Plot cards marked “Demo” are sample listings until a real plot is verified with khasra + papers + DLC + seller price. Never buy on demo data. <b>Jagatpura + Tonk Road/Shivdaspura + Ajmer Road + Sikar Road Faydemand Boards</b> below are beneficial-pocket guides only — <b>ye bikau plot ki list nahi hai</b>.</div>
 
 <div class="hero"><div class="wrap">
   <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
@@ -202,6 +202,20 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
   <div id="ajmerGrid" class="grid grid3"></div>
   <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
   <p class="muted">Khasra jamabandi + Bhu Naksha match · plot Northern Ring Road acquisition alignment ke andar hai ya nahi · farm land hai ya 90-A/conversion hua hai · JDA approved layout / RERA registration · Mahindra SEZ se exact distance khud map par dekho, seller ke claim par mat jao · highway commercial use ka approval alag se confirm karo · exact colony DLC e-Panjiyan par + checked date · list price par negotiation hota hai, final rate seller se usi din confirm karo.</p></div>
+</div></section>
+
+<section id="pilotSikar" style="background:#fff"><div class="wrap">
+  <div class="section-head"><h2>Sikar Road Faydemand Plot Board</h2>
+  <p class="muted">Sikar Road / north Jaipur side me aane wale time me <b>faydemand ho sakne wale plot pockets</b> — Metro Phase-2, VKI jobs, Vidhyadhar Nagar demand aur risk ke hisaab se.</p></div>
+  <div class="pilot-note"><b>⚠️ Ye bikau plot ki list nahi hai — faydemand area/pocket guide hai.</b> Yahan koi specific plot bikau ya available nahi bataya gaya hai, kyunki humein khud confirm nahi hai. Asli plot mile to papers, approval aur rate seller se verify karo.
+  <br><b>Metro sach:</b> Metro Phase-2 <b>approved</b> hai (8 Apr 2026, Prahladpura–Todi Mod, 41 km, 36 stations, target Sep 2031). North side stations: Chomu Puliya, Vidhyadhar Nagar Sec-2, Vidhyadhar Nagar, VKI 5/9/14, Harmada, Harmada Ghati, Todi Mod. North package bids Oct 2026 me check hue the — metro abhi <b>operational nahi</b> hai aur station ki exact position badal sakti hai.
+  <br><b>Number sach:</b> Vidhyadhar Nagar JDA planned colony hai — plot <b>sector/block + JDA Plot No.</b> se pehchana jata hai. <b>Khasra No.</b> revenue village ki jamabandi se aata hai. Dono alag hain, ek mat samjho.
+  <br><b>Ring Road sach:</b> Northern Ring Road abhi <b>proposed</b> hai, construction start nahi hua, acquisition stage hai.
+  <br><b>Rate kab dikhega?</b> Pehle sirf fayda aur risk dekho. Kisi pocket par <b>“Rate dekho”</b> click karoge tab <b>DLC + market estimate</b> khulega.
+  <br><b>Map note:</b> Site Map par north side sirf ek <b>approximate beneficial zone</b> circle hai. Kisi plot ka exact point nahi hai.</div>
+  <div id="sikarGrid" class="grid grid3"></div>
+  <div class="card" style="margin-top:18px"><h3>Asli plot mile to pehle ye verify karo</h3>
+  <p class="muted">Metro station se exact distance khud map par dekho, seller ke claim par mat jao · society patta hai ya JDA patta — dono ka farak samjho · 90-A/conversion status · VKI side industrial pollution/noise check karo · highway widening/acquisition alignment me plot hai ya nahi · location tag ke peeche distant village to nahi chhupa — map pin, panchayat/JDA area aur papers teeno match karo · Vidhyadhar me sector + JDA Plot No. layout se, village me khasra jamabandi/Bhu Naksha se · exact colony DLC e-Panjiyan par + checked date.</p></div>
 </div></section>
 
 <section id="compareSection" style="background:#fff"><div class="wrap">
@@ -398,6 +412,10 @@ function drawLayers(filter){
     zone3.bindPopup('<b>Ajmer Road Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Northern Ring Road proposed hai, construction start nahi. Medicity sirf reported hai.<br>Ye kisi ek plot ka exact point nahi hai.');
     zone3.on('click',()=>document.getElementById('pilotAjmer').scrollIntoView({behavior:'smooth'}));
     zone3.addTo(map);layers.push(zone3);
+    const zone4=L.circle([26.98,75.78],{color:'#175cd3',weight:3,dashArray:'8 8',fillColor:'#175cd3',fillOpacity:.10,radius:4500});
+    zone4.bindPopup('<b>Sikar Road Beneficial Zone (approximate)</b><br>Faydemand pocket guide hai — bikau plot ki list nahi.<br>Metro Phase-2 approved hai, operational nahi. Northern Ring Road proposed hai.<br>Ye kisi ek plot ka exact point nahi hai.');
+    zone4.on('click',()=>document.getElementById('pilotSikar').scrollIntoView({behavior:'smooth'}));
+    zone4.addTo(map);layers.push(zone4);
   }
   adminItems.forEach(a=>{
     if(filter!=='all'&&a.type!==filter)return;
@@ -477,7 +495,7 @@ function togglePocketRate(id,btn){
   const el=document.getElementById('pocket-rate-'+id);if(!el)return;
   const open=el.classList.toggle('open');
   if(btn)btn.textContent=open?'Rate band karo':'Rate dekho — DLC + estimate';
-  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets,...ajmerPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):id.startsWith('ajmer-')?ajmerRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
+  if(open&&!el.dataset.done){const x=[...pilotPockets,...tonkPockets,...ajmerPockets,...sikarPockets].find(p=>p.id===id);if(x){el.innerHTML=id.startsWith('tonk-')?tonkRateHtml(x):id.startsWith('ajmer-')?ajmerRateHtml(x):id.startsWith('sikar-')?sikarRateHtml(x):pilotRateHtml(x);el.dataset.done='1';}}
 }
 function renderPilot(){
   const el=document.getElementById('pilotGrid');if(!el)return;
@@ -606,6 +624,68 @@ function ajmerRateHtml(x){
 function renderAjmer(){
   const el=document.getElementById('ajmerGrid');if(!el)return;
   el.innerHTML=ajmerPockets.map(x=>`<article class="card pilot-card">
+    <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
+    <h3 style="margin-top:10px">${esc(x.title)}</h3>
+    <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
+    <p><b>Aane wale time me kyun faydemand:</b> ${esc(x.why)}</p>
+    <div class="kv">
+      <div><span>Nearby project / demand</span><b>${esc(x.project)}</b></div>
+      <div><span>Project status</span><b>${esc(x.status)}</b></div>
+    </div>
+    <div class="pilot-check"><b>⚠️ Risk / dhyaan do:</b> ${esc(x.risk)}</div>
+    <p style="margin-top:12px"><button class="btn small" type="button" onclick="togglePocketRate('${x.id}',this)">Rate dekho — DLC + estimate</button></p>
+    <div class="pocket-rate" id="pocket-rate-${x.id}" aria-live="polite"></div>
+    </article>`).join('');
+}
+
+const sikarPockets=[
+ {id:'sikar-vidhyadhar',title:'Vidhyadhar Nagar Metro Side Pocket',score:88,best:'Dream house · Independent flats · Rental',
+  why:'Settled JDA planned colony, ready demand aur Metro Phase-2 ke Vidhyadhar Nagar / Sec-2 stations side ka fayda. Ye sirf project news par depend nahi hai — rehne ki demand pehle se hai.',
+  project:'Metro Phase-2 (Vidhyadhar Nagar stations) + settled colony demand',status:'Metro Approved 8 Apr 2026, target Sep 2031 — operational nahi, station exact position badal sakti hai',
+  risk:'Entry premium pehle se high hai. Sector/block + JDA Plot No. layout/papers se match karo — ise Khasra No. mat samjho. Station distance khud verify karo.',
+  dlcText:'Vidhyadhar Nagar residential DLC: interior approx ₹25,100/sq yd, main road/exterior approx ₹29,300/sq yd',dlcLow:25100,dlcHigh:29300,estLow:65000,estHigh:110000},
+ {id:'sikar-vki',title:'VKI / Harmada Jobs + Metro Pocket',score:82,best:'Independent flats · Rental · Investment',
+  why:'VKI industrial jobs ki existing demand aur Metro ke VKI 5/9/14 + Harmada stations ka aane wala fayda — kaam karne walon ke rental/flats ke liye ye pocket faydemand ho sakta hai.',
+  project:'VKI industrial area (existing jobs) + Metro Phase-2',status:'Jobs existing; Metro Approved, target Sep 2031, operational nahi',
+  risk:'Industrial pollution/noise aur residential land use pehle check karo. Society patta vs JDA patta, 90-A aur exact station distance confirm karo.',
+  dlcText:'District-median reference approx ₹7,500 interior / ₹10,000 main road per sq yd',dlcLow:7500,dlcHigh:10000,estLow:22000,estHigh:40000},
+ {id:'sikar-todi',title:'Todi Mod Terminal Side Pocket',score:78,best:'Investment · Independent flats · Long-term home',
+  why:'Metro Phase-2 ka north terminal side Todi Mod hai. Terminal ke aas-paas connectivity aur demand badh sakti hai, isliye lambe time ke liye ye pocket faydemand ho sakta hai.',
+  project:'Metro Phase-2 Todi Mod terminal side',status:'Metro Approved 8 Apr 2026, target Sep 2031 — construction/operation abhi nahi, exact station position badal sakti hai',
+  risk:'Terminal premium pehle se maang sakte hain jabki metro chalne me time hai. Highway widening/acquisition alignment aur papers pehle confirm karo.',
+  dlcText:'District-median reference approx ₹7,500 interior / ₹10,000 main road per sq yd',dlcLow:7500,dlcHigh:10000,estLow:18000,estHigh:32000},
+ {id:'sikar-chomu',title:'Chomu Budget Side Pocket',score:70,best:'Dream house · Long-term investment',
+  why:'City-side ke muqable entry comparatively kam ho sakti hai aur Sikar Road connectivity ka fayda hai. Ghar banakar rehne walon aur lambe time walon ke liye faydemand ho sakta hai.',
+  project:'Sikar Road north growth (gradual)',status:'Koi turant confirmed station fayda pakka nahi; metro terminal Todi Mod side hai',
+  risk:'Daily travel distance, road/paani/sewer aur location tag check karo — Chomu naam ke peeche distant village ho sakta hai. Map pin + panchayat/JDA area match karo.',
+  dlcText:'District-median reference approx ₹7,500 interior / ₹10,000 main road per sq yd',dlcLow:7500,dlcHigh:10000,estLow:18000,estHigh:28000},
+ {id:'sikar-watch',title:'Interior / Ring Road Watchlist Pocket (Rajawas / Khora Shyamdas type)',score:60,best:'Long-term watchlist only',
+  why:'Agar Northern Ring Road final approve hokar banti hai to interior north pockets ko fayda ho sakta hai. Aaj ke din ye sirf watchlist hai, confirmed fayda nahi.',
+  project:'Northern Ring Road (proposed) + interior north growth',status:'Ring Road proposed — construction start nahi, acquisition stage',
+  risk:'Sabse zyada risk yahi hai: plot acquisition alignment ke andar ho sakta hai, ya location tag distant village chhupa sakta hai. Confirmed-project premium mat do; khasra, 90-A, patta type aur map pin pehle verify karo.',
+  dlcText:'District-median reference approx ₹7,500 interior / ₹10,000 main road per sq yd',dlcLow:7500,dlcHigh:10000,estLow:14000,estHigh:24000}
+];
+function sikarRateHtml(x){
+  const premLow=Math.round((x.estLow/x.dlcHigh-1)*100),premHigh=Math.round((x.estHigh/x.dlcLow-1)*100);
+  const rows=[100,111,200].map(size=>{
+    const low=size*x.estLow,high=size*x.estHigh;
+    const totalLow=low+stampEstimate(low,'man'),totalHigh=high+stampEstimate(high,'man');
+    return `<div><span>${size} sq yd example total*</span><b>${lakh(totalLow)} – ${lakh(totalHigh)}</b></div>`;
+  }).join('');
+  return `<b>DLC ${x.id==='sikar-vidhyadhar'?'rate':'reference'}:</b> ${x.dlcText}<br>
+  <span class="small muted">Vidhyadhar Nagar residential DLC exterior ₹35,000/sq m, interior ₹30,000/sq m official e-Panjiyan se read, checked 15 Dec 2026 (approx ₹29,300/₹25,100 per sq yd). Baaki Sikar Road colonies ka exact DLC verified nahi hai, isliye wahan <b>Jaipur district-median reference</b> label karke diya hai (main road ₹12,000/sq m, interior ₹9,000/sq m) — invent nahi kiya. Exact colony DLC registry se pehle e-Panjiyan par confirm karo.</span>
+  <div class="kv" style="margin-top:10px">
+    <div><span>Market estimate range</span><b>${inr(x.estLow)}–${inr(x.estHigh)}/sq yd</b></div>
+    <div><span>Premium over DLC${x.id==='sikar-vidhyadhar'?'':' reference'} (approx)</span><b>${premLow}%–${premHigh}%</b></div>
+    ${rows}
+  </div>
+  <p class="small"><b>Estimate samjho:</b> Dec 2026 asking signals — Sikar Road 99acres avg ₹59,850/sq yd (city + village mixed hai, isliye caution), 90–125 sq yd plots ka middle lagbhag ₹48,400, budget band ₹21,600–26,100 distant side, Harmada examples ₹18,800–39,377, Chomu example ₹25,000, 14 No. flyover paas gated benchmark ₹68,000/sq yd. Vidhyadhar Nagar plot signals ₹65,000–1,25,000/sq yd (derived lagbhag ₹1.14 lakh); prime sector examples isse upar benchmark only hain. Ye asking signals hain, sale price nahi, aur koi plot bikau bataya nahi gaya hai.</p>
+  <p class="small"><b>Asli plot mile to verify karo:</b> station exact distance · society patta vs JDA patta · 90-A/conversion · VKI pollution/land use · highway widening/acquisition alignment · map pin + panchayat/JDA area (location tag par mat jao) · Vidhyadhar me JDA Plot No., village me Khasra No. · exact DLC e-Panjiyan par.</p>
+  <p class="small muted">*Example total me stamp/registry estimate (man/joint buyer approx) shamil hai. Exact charges e-Panjiyan par confirm karo.</p>`;
+}
+function renderSikar(){
+  const el=document.getElementById('sikarGrid');if(!el)return;
+  el.innerHTML=sikarPockets.map(x=>`<article class="card pilot-card">
     <div class="row"><span class="pilot-stamp">Faydemand pocket</span><div class="score">${x.score}</div></div>
     <h3 style="margin-top:10px">${esc(x.title)}</h3>
     <p class="small muted">Best for: <b>${esc(x.best)}</b></p>
@@ -871,6 +951,16 @@ function chatCompute(raw,state){
   if(/dlc|डीएलसी|stamp duty|registry charge/.test(t)){
     return reply('<b>DLC rate</b> sarkar ka minimum rate hai, jis par stamp duty lagti hai. Ye seller ki market price nahi hai — market price aam taur par zyada hoti hai. Isliye hum suggestion me <b>market asking price + DLC premium + stamp estimate</b> teeno dekhte hain, sirf DLC nahi. Exact colony ka DLC e-Panjiyan par confirm karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'calculator\')">Rate Board / calculator</button><button type="button" onclick="chatGo(\'khasra\')">DLC reference table</button></div>');
   }
+  if(/sikar road|vidhyadhar|vidyadhar|harmada|chomu|todi mod|\bvki\b|सीकर|विद्याधर|हरमाड़ा|चोमू/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|paas|कितने|रेट/.test(t)&&!chatParseBudget(text)){
+    const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
+    const pockets=sikarPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
+      <b>Best for:</b> ${esc(x.best)}<br><b>Kyun faydemand:</b> ${esc(x.why)}<br>
+      <b>Nearby:</b> ${esc(x.project)} · <b>Status:</b> ${esc(x.status)}<br><b>Risk:</b> ${esc(x.risk)}
+      <div class="chat-actions"><button type="button" onclick="chatPocketRate('${x.id}','pilotSikar')">Rate dekho — DLC + estimate</button></div></div>`).join('');
+    return reply(`<b>Sikar Road side me plot chahiye</b> to pehle ye <b>faydemand pockets</b> dekho. <b>Ye bikau plot ki list nahi hai</b> — koi specific plot available nahi bataya gaya hai, kyunki humein khud confirm nahi hai.<br>
+    <b>Dhyaan do:</b> Metro Phase-2 <b>approved</b> hai (target Sep 2031) lekin operational nahi, station exact position badal sakti hai. Northern Ring Road abhi <b>proposed</b> hai — confirmed-project premium mat do. Vidhyadhar Nagar me <b>JDA Plot No.</b> hota hai, village me <b>Khasra No.</b> — dono alag hain.${wantsRate?'<br>Rate har pocket ke <b>“Rate dekho”</b> button par milega — DLC + market estimate ke saath.':''}${pockets}
+    <div class="chat-actions"><button type="button" onclick="chatGo('pilotSikar')">Sikar Faydemand Board kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
+  }
   if(/ajmer road|bhankrota|mahapura|mahindra|kalwara|bagru|chhitroli|अजमेर|भांकरोटा|महिंद्रा|बगरू/.test(t)&&!/khasra|खसरा/.test(t)&&/plot|rate|area|beneficial|chahiye|faydemand|paas|कितने|रेट/.test(t)&&!chatParseBudget(text)){
     const wantsRate=/rate|price|kimat|keemat|bhav|kitne|कितने|रेट/.test(t);
     const pockets=ajmerPockets.map((x,i)=>`<div class="result"><b>${i+1}. ${esc(x.title)}</b> · Score <b>${x.score}/100</b><br>
@@ -980,7 +1070,7 @@ function chatCalcPlot(id){
 }
 document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleChat(false);});
 
-initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAjmer();renderAdmin();runCalculator();
+initMap();renderProjects();renderPlots();renderPilot();renderTonk();renderAjmer();renderSikar();renderAdmin();runCalculator();
 </script>
 </body>
 </html>
