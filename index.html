@@ -39,6 +39,31 @@ details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:
 footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 .modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:2000;padding:18px;overflow:auto}.modal.open{display:block}.modal-box{background:#fff;max-width:760px;margin:28px auto;border-radius:22px;padding:24px}.close{float:right;border:0;background:#eef2f0;border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer}
 @media(max-width:850px){.grid3,.grid2,.trust{grid-template-columns:1fr}.navlinks{display:none}#map{height:430px}.hero{padding-top:38px}}
+
+/* Naksha Dost chatbot */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#chatFab{position:fixed;right:16px;bottom:16px;z-index:1500;border:2px solid var(--amber);background:var(--green);color:#fff;border-radius:999px;padding:13px 18px;font:inherit;font-weight:850;cursor:pointer;box-shadow:0 12px 30px rgba(61,15,24,.35)}
+#chatFab:hover{background:var(--green2)}
+#chatPanel{position:fixed;right:16px;bottom:76px;z-index:1500;width:min(392px,calc(100vw - 24px));height:min(620px,calc(100dvh - 104px));background:#fffaf6;border:2px solid var(--amber);border-radius:22px;box-shadow:0 22px 55px rgba(61,15,24,.35);display:none;flex-direction:column;overflow:hidden}
+#chatPanel.open{display:flex}
+.chat-head{background:linear-gradient(135deg,#4a121d,#7a1f2b);color:#fff;padding:13px 16px;display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.chat-head b{font-size:17px}.chat-head span{display:block;font-size:12px;color:#f3d9d3}
+#chatClose{border:0;background:rgba(255,255,255,.16);color:#fff;border-radius:50%;width:34px;height:34px;font-size:19px;cursor:pointer;flex:0 0 auto}
+#chatLog{flex:1;overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:10px;background:#fff8f3}
+.chat-msg{max-width:92%;padding:10px 12px;border-radius:16px;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.chat-msg.bot{background:#fff;border:1px solid var(--line);border-bottom-left-radius:5px;align-self:flex-start}
+.chat-msg.user{background:var(--green);color:#fff;border-bottom-right-radius:5px;align-self:flex-end}
+.chat-msg .result{margin-top:8px;padding:11px}
+.chat-chips{display:flex;flex-wrap:wrap;gap:7px;align-self:flex-start;max-width:100%}
+.chat-chip{border:1.5px dashed var(--green2);background:var(--mint);color:var(--green);border-radius:999px;padding:7px 11px;font:inherit;font-size:13px;font-weight:750;cursor:pointer}
+.chat-chip:hover{background:#f6d8d2}
+.chat-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chat-actions button{border:1px solid var(--green);background:#fff;color:var(--green);border-radius:999px;padding:6px 10px;font:inherit;font-size:12.5px;font-weight:750;cursor:pointer}
+#chatForm{display:flex;gap:8px;padding:11px;border-top:1px solid var(--line);background:#fff}
+#chatInput{flex:1;padding:11px;border-radius:999px}
+#chatSend{border:0;background:var(--amber);color:#231a00;border-radius:999px;padding:0 17px;font:inherit;font-weight:850;cursor:pointer}
+@media(max-width:850px){#chatPanel{right:12px;bottom:72px}#chatFab{right:12px;bottom:12px;padding:12px 15px}}
+@media print{#chatFab,#chatPanel{display:none!important}}
 @media print{header,.hero,.demo-banner,.map-tools,#finder,#calculator,#admin,#compareSection,.no-print{display:none!important}body{background:#fff}section{padding:12px 0}.card{box-shadow:none}}
 </style>
 </head>
@@ -54,7 +79,7 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
   <span class="eyebrow">Gulabi Naksha • Jaipur + Outer Urban Jaipur only</span>
   <h1 data-en="Plot lene se pehle, naksha samjho." data-hi="प्लॉट लेने से पहले, नक्शा समझो।">Plot lene se pehle, naksha samjho.</h1>
   <p data-en="See plots on a map, understand khasra number, government DLC rate and real market price, and check which upcoming road, metro or project is coming near the plot." data-hi="मैप पर प्लॉट देखें, खसरा नंबर, सरकारी DLC रेट और असली मार्केट कीमत समझें, और जानें कि प्लॉट के पास कौन-सी सड़क, मेट्रो या प्रोजेक्ट आ रहा है।">See plots on a map, understand khasra number, government DLC rate and real market price, and check which upcoming road, metro or project is coming near the plot.</p>
-  <div class="hero-actions"><a class="btn amber" href="#finder">Budget se plot dhundho</a><a class="btn light" href="#mapSection">Site Map dekho</a><a class="btn light" href="#sell">Plot bechna hai</a></div>
+  <div class="hero-actions"><a class="btn amber" href="#finder">Budget se plot dhundho</a><a class="btn light" href="#mapSection">Site Map dekho</a><a class="btn light" href="#sell">Plot bechna hai</a><button class="btn light" type="button" onclick="toggleChat(true)">💬 Naksha Dost se poochho</button></div>
   <div class="trust">
     <div><b>Map + Khasra</b><span>Where is the plot, really?</span></div>
     <div><b>DLC vs Market</b><span>Government rate is not selling price</span></div>
@@ -140,7 +165,7 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 </div></section>
 
 <section id="finder"><div class="wrap">
-  <div class="section-head"><h2>Budget Se Plot</h2><p class="muted">This is step 1. After deployment, the chatbot will ask these questions in simple Hindi/English and suggest properties for Airbnb, independent flats, dream house or investment.</p></div>
+  <div class="section-head"><h2>Budget Se Plot</h2><p class="muted">Use this finder, or tap <b>Naksha Dost</b> (bottom-right) and answer in simple Hindi/English/Hinglish — dream house, Airbnb, independent flats, investment ya plot bechna.</p></div>
   <div class="grid grid2">
     <div class="card">
       <label>What do you want?</label>
@@ -235,9 +260,21 @@ footer{background:#3d0f18;color:#dcefe2;padding:34px 0}footer a{color:#fff}
 
 <footer><div class="wrap">
   <b>Gulabi Naksha</b> — Demo by Dhruv Mathur<br>
-  <span class="small">Jaipur + outer urban Jaipur · Plots · DLC vs market price · Upcoming projects · Buy/sell guidance<br>Next after deployment: Hindi/English chatbot for budget-based property suggestions.</span>
+  <span class="small">Jaipur + outer urban Jaipur · Plots · DLC vs market price · Upcoming projects · Buy/sell guidance<br>Naksha Dost chatbot: Hindi/English/Hinglish me budget-based demo suggestions — dream house, Airbnb, flats, investment aur selling guidance.</span>
 </div></footer>
 
+
+<button id="chatFab" type="button" aria-label="Open Naksha Dost chatbot" aria-expanded="false" aria-controls="chatPanel" onclick="toggleChat()">💬 Naksha Dost</button>
+<div id="chatPanel" role="dialog" aria-label="Naksha Dost chatbot" aria-hidden="true">
+  <div class="chat-head"><div><b>🏰 Naksha Dost</b><span>Jaipur plot dost · Hindi / English / Hinglish · Demo suggestions</span></div>
+  <button id="chatClose" type="button" aria-label="Close chatbot" onclick="toggleChat(false)">×</button></div>
+  <div id="chatLog" role="log" aria-live="polite" aria-label="Chat messages"></div>
+  <form id="chatForm" onsubmit="return sendChat(event)">
+    <label class="sr-only" for="chatInput">Type your question about Jaipur plots</label>
+    <input id="chatInput" type="text" autocomplete="off" maxlength="300" placeholder="Example: 60 lakh me ghar ke liye plot">
+    <button id="chatSend" type="submit">Send</button>
+  </form>
+</div>
 <div class="modal" id="detailModal"><div class="modal-box"><button class="close" onclick="closeModal()">×</button><div id="detailBody"></div></div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
@@ -395,7 +432,7 @@ function runFinder(){
     Demo asking: <b>${lakh(p.price)}</b> · Estimated total with stamp/registration: <b>${lakh(p.total)}</b> ${p.total>budget?'(above your budget)':'(within budget)'}<br>
     <span class="small">${p.why}<br><b>Risk:</b> ${p.risk}</span><br>
     <button class="btn small" onclick="showPlot('${p.id}')">See details</button></div>`).join('')
-    +'<p class="small muted">Demo matches only. Real chatbot will use verified plots, real asking price, DLC and project status.</p>';
+    +'<p class="small muted">Demo matches only. Naksha Dost chatbot bhi abhi demo plots par suggestion deta hai; verified listings aane par real asking price, DLC aur project status use hoga.</p>';
 }
 function runCalculator(){
   const area=+document.getElementById('calcArea').value,dlc=+document.getElementById('calcDlc').value,market=+document.getElementById('calcMarket').value,buyer=document.getElementById('calcBuyer').value;
@@ -462,6 +499,204 @@ document.querySelectorAll('#filters .chip').forEach(btn=>btn.addEventListener('c
   document.querySelectorAll('#filters .chip').forEach(b=>b.classList.remove('active'));btn.classList.add('active');drawLayers(btn.dataset.filter);
 }));
 document.getElementById('detailModal').addEventListener('click',e=>{if(e.target.id==='detailModal')closeModal();});
+
+/* ===== Naksha Dost chatbot (rule-based, no API key, demo data only) ===== */
+/* CHATBOT LOGIC START */
+const CHAT_PURPOSE_LABEL={home:'Dream house',airbnb:'Airbnb / rental',flats:'Independent flats',investment:'Investment'};
+const CHAT_SIDE_LABEL={all:'Any side',south:'South — Tonk Road / Jagatpura / Sitapura',west:'West — Ajmer Road / Kalwar Road',east:'East — Agra Road / Bassi',north:'North — Vidhyadhar Nagar / Delhi Road'};
+const CHAT_PLOT_STATUS={p1:'Land pooling work reported under way; Metro Phase-2 approved',p2:'Jhalana elevated road approved, start not confirmed',p3:'Medicity only reported — not confirmed',p4:'North Ring Road proposed — approval sought',p5:'Hi-Tech City only reported — not confirmed',p6:'Metro Phase-2 approved',p7:'Metro Phase-2 approved',p8:'Existing city demand; no single confirmed project premium'};
+function chatNorm(t){return String(t||'').toLowerCase().trim();}
+function chatParseBudget(text){
+  const t=chatNorm(text).replace(/,/g,'');
+  let m=t.match(/(\d+(?:\.\d+)?)\s*(crore|cr|करोड़)/); if(m)return Math.round(parseFloat(m[1])*10000000);
+  m=t.match(/(\d+(?:\.\d+)?)\s*(lakh|lakhs|lac|lacs|लाख)/); if(m)return Math.round(parseFloat(m[1])*100000);
+  m=t.match(/(?:₹|rs\.?|inr)\s*(\d{5,})/); if(m)return parseInt(m[1],10);
+  m=t.match(/budget[^0-9]*(\d+(?:\.\d+)?)/); if(m){const v=parseFloat(m[1]);return v<1000?Math.round(v*100000):Math.round(v);}
+  m=t.match(/^\s*(\d+(?:\.\d+)?)\s*$/); if(m){const v=parseFloat(m[1]);return v<1000?Math.round(v*100000):Math.round(v);}
+  return null;
+}
+function chatDetectPurpose(t){
+  if(/airbnb|rental|kiraya|kiraye|किराया|rent/.test(t))return 'airbnb';
+  if(/independent flat|flats|flat banana|flat banane|फ्लैट/.test(t))return 'flats';
+  if(/investment|nivesh|invest|निवेश/.test(t))return 'investment';
+  if(/dream house|ghar|house|home|makaan|makan|घर|मकान/.test(t))return 'home';
+  return null;
+}
+function chatDetectSide(t){
+  if(/vidhyadhar|vidyadhar|north|delhi road|ambabari/.test(t))return 'north';
+  if(/jagatpura|sitapura|tonk|sanganer|shivdaspura|airport|south/.test(t))return 'south';
+  if(/ajmer|kalwar|mansarovar|bagru|west/.test(t))return 'west';
+  if(/bassi|agra road|east/.test(t))return 'east';
+  if(/any side|koi bhi|kahin bhi|anywhere/.test(t))return 'all';
+  return null;
+}
+function chatPurposeChips(){return [
+ {label:'🏠 Dream house',value:'dream house'},{label:'🏨 Airbnb / rental',value:'airbnb'},
+ {label:'🏢 Independent flats',value:'independent flats'},{label:'📈 Investment',value:'investment'},
+ {label:'🤝 Plot bechna hai',value:'plot bechna hai'},{label:'🧾 Khasra / DLC samjho',value:'khasra aur dlc samjhao'}];}
+function chatBudgetChips(){return ['40 lakh','60 lakh','80 lakh','1 crore','1.5 crore'].map(v=>({label:'₹'+v,value:v}));}
+function chatSideChips(){return [
+ {label:'Any side',value:'any side'},{label:'South — Tonk/Jagatpura',value:'south side'},
+ {label:'West — Ajmer Road',value:'ajmer road side'},{label:'North — Vidhyadhar Nagar',value:'vidhyadhar nagar side'},
+ {label:'East — Bassi/Agra Road',value:'east side'}];}
+function chatResults(purpose,budget,side){
+  const list=plots.filter(p=>side==='all'||p.side===side).map(p=>{
+    const price=p.size*p.market,stamp=stampEstimate(Math.max(price,p.size*p.dlc),'man'),total=price+stamp;
+    return {...p,price,stamp,total,fit:plotScore(p,purpose)-(total>budget?25:0)};
+  }).sort((a,b)=>b.fit-a.fit).slice(0,3);
+  const cards=list.map((p,i)=>{
+    const premium=((p.market/p.dlc-1)*100).toFixed(0);
+    return `<div class="result ${p.total>budget?'warn':''}"><b>${i+1}. ${esc(p.name)}</b> <span class="tag purple">Demo plot</span><br>
+    Score <b>${plotScore(p,purpose)}/100</b> · Size ${p.size} sq yd<br>
+    Demo asking ${lakh(p.price)} (${inr(p.market)}/sq yd) · DLC demo ${inr(p.dlc)}/sq yd · Premium over DLC ${premium}%<br>
+    Stamp/registration estimate ${lakh(p.stamp)} · <b>Total estimate ${lakh(p.total)}</b> ${p.total>budget?'(budget se upar)':'(budget ke andar)'}<br>
+    <b>Nearby project:</b> ${esc(p.project)} (${p.distance} km demo) · <b>Status:</b> ${esc(CHAT_PLOT_STATUS[p.id]||'Check project status')}<br>
+    <b>Kyun achha:</b> ${esc(p.why)}<br><b>Risk:</b> ${esc(p.risk)}
+    <div class="chat-actions"><button type="button" onclick="showPlot('${p.id}')">Details</button>
+    <button type="button" onclick="chatFocusPlot('${p.id}')">Map par dekho</button>
+    <button type="button" onclick="chatCalcPlot('${p.id}')">Rate calculator</button></div></div>`;
+  }).join('');
+  return `<b>${esc(CHAT_PURPOSE_LABEL[purpose])}</b> · Budget <b>${lakh(budget)}</b> · ${esc(CHAT_SIDE_LABEL[side])}<br>
+  Ye <b>demo/sample plot suggestions</b> hain — real khasra, owner ya seller price nahi hai. Verified listings aane tak in par advance mat do. Koi profit guarantee nahi hai; project status aur papers check karna zaroori hai.${cards}
+  <div class="chat-actions"><button type="button" onclick="chatGo('finder')">Budget finder kholo</button>
+  <button type="button" onclick="chatGo('khasra')">Khasra check</button>
+  <button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`;
+}
+function chatAreaGuide(purpose){
+  if(purpose==='airbnb')return `<b>Airbnb / rental ke liye best area type:</b><br>
+  1. <b>Sitapura / Airport side</b> — jobs, airport aur approved Metro Phase-2 demand.<br>
+  2. <b>Jagatpura side</b> — education, hospital aur city demand; Jhalana elevated road approved hai, start confirm nahi.<br>
+  3. <b>Vidhyadhar Nagar side</b> — developed north Jaipur + approved Metro; price pehle se high ho sakta hai.<br>
+  Dhyaan do: ye area guidance hai, income guarantee nahi. Land use, colony approval aur real rent check karo.`;
+  if(purpose==='flats')return `<b>Independent flats ke liye beneficial area type:</b><br>
+  1. <b>Jagatpura / Sitapura</b> — rental demand aur city access.<br>
+  2. <b>Vidhyadhar Nagar</b> — developed demand + approved Metro, lekin entry price high.<br>
+  3. <b>Tonk Road / Shivdaspura</b> — south growth aur land-pooling work reported; scheme approval aur conversion check karo.<br>
+  Flats se pehle land use, road width, JDA approval aur paani/sewer zaroor check karo.`;
+  if(purpose==='investment')return `<b>Investment me status sabse important hai:</b> approved/under-construction project par premium samajh aata hai; sirf proposed/reported project (North Ring Road, Hi-Tech City, Medicity) par confirmed-project wala price mat do. Ajmer Road aur Bassi side entry price kam ho sakta hai, lekin risk zyada hai. Profit ki koi guarantee nahi hai.`;
+  return `<b>Dream house ke liye:</b> family use me developed area, road, paani, school aur daily travel pehle dekho — sirf aane wale project ke naam par door plot mat lo. Vidhyadhar Nagar/Jagatpura developed demand wale hain; Tonk Road/Shivdaspura growth side hai; Ajmer Road side budget me bada plot mil sakta hai, lekin project status check karo.`;
+}
+function chatCompute(raw,state){
+  const text=String(raw||'').slice(0,300), t=chatNorm(text);
+  const st={step:'start',purpose:null,budget:null,side:null,sellSize:null,...(state||{})};
+  const reply=(html,chips)=>({html,chips:chips||chatPurposeChips(),state:st});
+  if(!t)return reply('Kuch likho ya neeche option chuno. Example: <b>60 lakh me ghar ke liye plot</b>.');
+  if(/api key|password|secret|system prompt|code likh|python code|movie|cricket|weather|recipe|homework|gaana|song/.test(t)){
+    return reply('Sorry dost, main sirf <b>Jaipur plot, khasra, DLC, upcoming project aur buy/sell guidance</b> me madad karta hoon. Neeche se ek option chuno ya apna budget batao.');
+  }
+  if(t.length<40&&(/^(hii+|hello|hey|namaste|namaskar)\b/.test(t)||/^(नमस्ते|नमस्कार)/.test(t))){
+    st.step='purpose';
+    return reply('Namaste! 🙏 Main <b>Naksha Dost</b> hoon. Main Jaipur me plot samajhne me madad karunga — dream house, Airbnb, flats, investment ya plot bechna. Suggestions abhi <b>demo plots</b> par hain, real listing nahi. Aapko kya chahiye?');
+  }
+  // Seller flow steps
+  if(st.step==='sellerSize'){
+    const m=t.match(/(\d+(?:\.\d+)?)/);
+    if(m){st.sellSize=parseFloat(m[1]);st.step='sellerRate';
+      return reply(`Plot size <b>${st.sellSize} sq yd</b> note kar liya. Aas-paas ke plots lagbhag kitne ₹ per sq yd me bik rahe hain? Agar nahi pata, option chuno.`,
+      [{label:'₹20,000/sq yd',value:'20000'},{label:'₹30,000/sq yd',value:'30000'},{label:'₹40,000/sq yd',value:'40000'},{label:'Nahi pata',value:'nahi pata'}]);}
+  }
+  if(st.step==='sellerRate'){
+    const m=t.replace(/,/g,'').match(/(\d{4,6})/);
+    st.step='start';
+    if(!m)return reply('Koi baat nahi. Pehle aas-paas ke 2–3 real seller rates aur apne area ka DLC rate pata karo, phir price rakho. Seller guide me size, DLC aur nearby market rate daal kar range dekh sakte ho.<div class="chat-actions"><button type="button" onclick="chatGo(\'sell\')">Seller guide kholo</button></div>');
+    const market=parseInt(m[1],10),low=Math.round(market*0.97),high=Math.round(market*1.05);
+    return reply(`Guide asking range: <b>${inr(low)} – ${inr(high)} per sq yd</b>.<br>${st.sellSize?`Total ${st.sellSize} sq yd par lagbhag <b>${lakh(st.sellSize*low)} – ${lakh(st.sellSize*high)}</b>.<br>`:''}
+    Ye final price nahi hai. DLC rate, documents, road, colony approval aur project status (proposed/approved/under construction) se price badalta hai. Jamabandi, registry chain, mutation, khasra map aur DLC print ready rakho.
+    <div class="chat-actions"><button type="button" onclick="chatGo('sell')">Seller guide kholo</button><button type="button" onclick="chatGo('calculator')">DLC calculator</button></div>`);
+  }
+  if(/bechna|bechne|sell|selling|बेचना/.test(t)){
+    st.step='sellerSize';
+    return reply('Plot bechne me main asking-price range samjha sakta hoon. Pehle batao: <b>plot size kitne sq yd (gaj) hai?</b>',
+    [{label:'100 sq yd',value:'100'},{label:'200 sq yd',value:'200'},{label:'300 sq yd',value:'300'}]);
+  }
+  if(/vidhyadhar|vidyadhar/.test(t)&&/khasra|खसरा/.test(t)){
+    return reply('<b>Vidhyadhar Nagar</b> JDA planned colony/sector area hai. Wahan plot aam taur par <b>sector/block + JDA plot number</b> se pehchana jata hai, sirf khasra number se nahi. Khasra number revenue village ki jamabandi se aata hai. Dono ko ek mat samjho. Papers me jo number hai, use Real Khasra Check se official Bhu Naksha/Apna Khata par verify karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'khasra\')">Real Khasra Check</button></div>');
+  }
+  if(/khasra|खसरा|jamabandi|bhu naksha/.test(t)){
+    return reply('<b>Khasra number</b> revenue village me ek plot/field ka number hota hai, jo jamabandi aur Bhu Naksha map me milta hai. Seller ke papers wala khasra, jamabandi wala khasra aur map wala plot — teeno match hone chahiye. Hum real khasra invent nahi karte. Tehsil + village + papers wala khasra daal kar official check karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'khasra\')">Real Khasra Check kholo</button></div>');
+  }
+  if(/dlc|डीएलसी|stamp duty|registry charge/.test(t)){
+    return reply('<b>DLC rate</b> sarkar ka minimum rate hai, jis par stamp duty lagti hai. Ye seller ki market price nahi hai — market price aam taur par zyada hoti hai. Isliye hum suggestion me <b>market asking price + DLC premium + stamp estimate</b> teeno dekhte hain, sirf DLC nahi. Exact colony ka DLC e-Panjiyan par confirm karo.<div class="chat-actions"><button type="button" onclick="chatGo(\'calculator\')">Rate Board / calculator</button><button type="button" onclick="chatGo(\'khasra\')">DLC reference table</button></div>');
+  }
+  const purpose=chatDetectPurpose(t), side=chatDetectSide(t), budget=chatParseBudget(text);
+  if(purpose)st.purpose=purpose;
+  if(side)st.side=side;
+  if(budget)st.budget=budget;
+  const wantsGuide=/best place|best area|kahan|kaha|beneficial|achha area|acha area|sahi area/.test(t);
+  if(st.purpose&&wantsGuide&&!st.budget){
+    st.step='budget';
+    return reply(chatAreaGuide(st.purpose)+'<br><br>Ab apna <b>total budget</b> batao (stamp/registry mila kar), main demo matches dikhata hoon.',chatBudgetChips());
+  }
+  if(!st.purpose){
+    st.step='purpose';
+    return reply('Samajh gaya. Pehle ye batao, plot kis kaam ke liye chahiye?');
+  }
+  if(!st.budget){
+    st.step='budget';
+    return reply(`${esc(CHAT_PURPOSE_LABEL[st.purpose])} ke liye total budget kitna hai? Stamp/registry mila kar socho. Example: <b>60 lakh</b> ya <b>1 crore</b>.`,chatBudgetChips());
+  }
+  if(!st.side){
+    st.step='side';
+    return reply(`Budget <b>${lakh(st.budget)}</b> note kar liya. Jaipur ki kaunsi side pasand hai?`,chatSideChips());
+  }
+  const done={purpose:st.purpose,budget:st.budget,side:st.side};
+  st.step='start';st.purpose=null;st.budget=null;st.side=null;
+  return reply(chatResults(done.purpose,done.budget,done.side),
+   [{label:'🔄 Nayi search',value:'hello'},{label:'🧾 Khasra/DLC samjho',value:'khasra aur dlc samjhao'},{label:'🤝 Plot bechna hai',value:'plot bechna hai'}]);
+}
+/* CHATBOT LOGIC END */
+let chatState={step:'start',purpose:null,budget:null,side:null,sellSize:null},chatOpened=false;
+function chatAppend(html,who){
+  const log=document.getElementById('chatLog'),div=document.createElement('div');
+  div.className='chat-msg '+who;
+  if(who==='user')div.textContent=html;else div.innerHTML=html;
+  log.appendChild(div);log.scrollTop=log.scrollHeight;return div;
+}
+function chatAppendChips(chips){
+  if(!chips||!chips.length)return;
+  const log=document.getElementById('chatLog'),wrap=document.createElement('div');wrap.className='chat-chips';
+  chips.forEach(c=>{const b=document.createElement('button');b.type='button';b.className='chat-chip';b.textContent=c.label;
+    b.addEventListener('click',()=>handleChat(c.value));wrap.appendChild(b);});
+  log.appendChild(wrap);log.scrollTop=log.scrollHeight;
+}
+function handleChat(text){
+  chatAppend(text,'user');
+  const out=chatCompute(text,chatState);chatState=out.state;
+  setTimeout(()=>{chatAppend(out.html,'bot');chatAppendChips(out.chips);},180);
+}
+function sendChat(e){
+  e.preventDefault();
+  const input=document.getElementById('chatInput'),v=input.value.trim();
+  if(!v)return false;
+  input.value='';handleChat(v);return false;
+}
+function toggleChat(open){
+  const panel=document.getElementById('chatPanel'),fab=document.getElementById('chatFab');
+  const show=open===undefined?!panel.classList.contains('open'):open;
+  panel.classList.toggle('open',show);
+  panel.setAttribute('aria-hidden',String(!show));
+  fab.setAttribute('aria-expanded',String(show));
+  if(show&&!chatOpened){chatOpened=true;
+    chatAppend('Namaste! 🙏 Main <b>Naksha Dost</b> hoon. Jaipur plot, budget, khasra, DLC aur aane wale projects simple bhasha me samjhaunga. Suggestions abhi <b>demo plots</b> par hain — real khasra/owner/price invent nahi karunga.','bot');
+    chatAppendChips(chatPurposeChips());
+  }
+  if(show)setTimeout(()=>document.getElementById('chatInput').focus(),60);
+}
+function chatGo(id){toggleChat(false);const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:'smooth'});}
+function chatFocusPlot(id){
+  const p=plots.find(x=>x.id===id);if(!p)return;
+  toggleChat(false);document.getElementById('mapSection').scrollIntoView({behavior:'smooth'});
+  if(map)setTimeout(()=>map.setView([p.lat,p.lng],13),350);
+}
+function chatCalcPlot(id){
+  const p=plots.find(x=>x.id===id);if(!p)return;
+  document.getElementById('calcArea').value=p.size;
+  document.getElementById('calcDlc').value=p.dlc;
+  document.getElementById('calcMarket').value=p.market;
+  runCalculator();chatGo('calculator');
+}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')toggleChat(false);});
+
 initMap();renderProjects();renderPlots();renderAdmin();runCalculator();
 </script>
 </body>

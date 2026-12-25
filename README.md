@@ -11,6 +11,7 @@ A clean, beginner-friendly website for Jaipur and outer urban Jaipur land decisi
 - Simple learning section: khasra, DLC, market price, project status, safe buying steps.
 - Admin demo to add a project/plot with compulsory source note; saves in browser local storage.
 - Hindi/English toggle for main hero text.
+- **Naksha Dost chatbot** (local update, not yet deployed): floating bottom-right chat in English/Hindi/Hinglish. Rule-based, no API key. Guided purpose → budget → side flow with top-3 demo plot matches (market asking + DLC premium + stamp estimate, why/risk, project status), Airbnb/flats/dream-house/investment area guidance, khasra/DLC explanations, Vidhyadhar Nagar JDA plot no. vs khasra no., and seller asking-range flow. Demo suggestions only until verified listings exist.
 - Print/PDF plot report.
 
 ## Data honesty rule
@@ -34,8 +35,8 @@ Then open `http://127.0.0.1:8765/`.
 - Demo plot cards remain clearly labelled until a real plot is verified.
 
 ## Next steps
-1. Add verified real plot listings area by area.
-2. Add Hindi/English chatbot for budget-based suggestions: dream house, Airbnb, independent flats, investment and selling guidance.
+1. Dhruv checks the local Naksha Dost chatbot preview/report; push/deploy only after his OK.
+2. Add verified real plot listings area by area, then point the chatbot at verified data.
 
 ## Author
 Dhruv Mathur
